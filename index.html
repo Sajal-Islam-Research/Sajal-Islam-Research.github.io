@@ -188,10 +188,13 @@ summary{cursor:pointer;font-weight:600;min-height:52px;display:flex;align-items:
 details[open]{padding-bottom:12px}
 
 /* cv */
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:16px;align-items:start}
+#v-awards .cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:900px){#v-awards .cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){#v-awards .cards{grid-template-columns:minmax(0,1fr)}}
 .award{border-radius:14px;padding:20px;border:1px solid var(--rule);background:var(--card)}
-.award.top{background:linear-gradient(140deg,#7a1f45,#0a1a1f);color:#fff;border:0;grid-column:span 2}
-.award .ph{display:block;width:calc(100% + 40px);max-width:none;margin:-20px -20px 14px;aspect-ratio:16/10;object-fit:cover;border-radius:14px 14px 0 0}
+.award.top{background:linear-gradient(140deg,#7a1f45,#0a1a1f);color:#fff;border:0;grid-column:1/-1}
+.award .ph{display:block;width:calc(100% + 40px);max-width:none;height:auto;margin:-20px -20px 14px;border-radius:14px 14px 0 0}
 .award .cr{display:block;font-size:12.5px;margin-top:6px;opacity:.8}
 .award .y{font-size:14px;font-weight:600;color:var(--hot)}
 .award.top .y{color:#ffb3c8}
@@ -497,10 +500,10 @@ footer a{color:#cfe0e5}
     <h2>Honors &amp; awards</h2>
     <div class="cards">
       <div class="award top"><div class="y">2026</div><b>IEEE NPSS Graduate Scholarship Award</b><span>IEEE Nuclear and Plasma Sciences Society, given to a small number of graduate researchers worldwide · <a href="https://www.vanderbilt.edu/vinse/2026/04/02/ims-2026-ph-d-graduate-sajal-islam-wins-ieee-npss-graduate-scholarship-award/">news</a> · <a href="https://ieee-npss.org/awards/2026-award-winners/">IEEE NPSS winners list</a></span></div>
-      <div class="award"><img class="ph" src="images/award-anchor-2024.jpg?v=2" alt="Sajal Islam on stage holding his Anchor Award certificate, with his name and Research Excellence on the screen behind him" width="1290" height="1028" loading="lazy" style="aspect-ratio:5/4"><div class="y">2024</div><b>Anchor Award for Research Excellence</b><span>Graduate Student Council, Vanderbilt · <a href="https://www.vanderbilt.edu/vinse/2024/04/29/ims-phd-candidate-sajal-islam-wins-anchor-award-for-research-excellence/">VINSE feature</a> · <a href="https://news.vanderbilt.edu/2024/06/17/graduate-student-council-announces-2024-anchor-award-winners/">Vanderbilt News announcement</a></span><span class="cr">Photo: Vanderbilt University</span></div>
-      <div class="award"><img class="ph" src="images/award-nanoday-2023.jpg" alt="Sajal Islam receiving the Fan Favorite Poster Award certificate on stage at VINSE NanoDay" width="650" height="469" loading="lazy" style="object-position:50% 35%"><div class="y">2023</div><b>Fan Favorite Poster Award</b><span>VINSE NanoDay, Vanderbilt · <a href="https://my.vanderbilt.edu/vinsenews/2023/12/2023-nanoday-poster-award-winners/">news</a></span><span class="cr">Photo: Vanderbilt University</span></div>
+      <div class="award"><img class="ph" src="images/award-anchor-2024.jpg?v=2" alt="Sajal Islam on stage holding his Anchor Award certificate, with his name and Research Excellence on the screen behind him" width="1290" height="1028" loading="lazy"><div class="y">2024</div><b>Anchor Award for Research Excellence</b><span>Graduate Student Council, Vanderbilt · <a href="https://www.vanderbilt.edu/vinse/2024/04/29/ims-phd-candidate-sajal-islam-wins-anchor-award-for-research-excellence/">VINSE feature</a> · <a href="https://news.vanderbilt.edu/2024/06/17/graduate-student-council-announces-2024-anchor-award-winners/">Vanderbilt News announcement</a></span><span class="cr">Photo: Vanderbilt University</span></div>
+      <div class="award"><img class="ph" src="images/award-nanoday-2023.jpg" alt="Sajal Islam receiving the Fan Favorite Poster Award certificate on stage at VINSE NanoDay" width="650" height="469" loading="lazy"><div class="y">2023</div><b>Fan Favorite Poster Award</b><span>VINSE NanoDay, Vanderbilt · <a href="https://my.vanderbilt.edu/vinsenews/2023/12/2023-nanoday-poster-award-winners/">news</a></span><span class="cr">Photo: Vanderbilt University</span></div>
+      <div class="award"><img class="ph" src="images/award-msu-2021.jpg" alt="Sajal Islam holding the 2021 Certified Distance Educator Award, fist-bumping Dr. Robert Mayanovic" width="1200" height="675" loading="lazy"><div class="y">2021</div><b>Certified Distance Educator</b><span>Missouri State University, with Dr. Robert Mayanovic · <a href="https://blogs.missouristate.edu/physics/2021/05/18/making-an-impact-as-an-instructor/">story</a></span><span class="cr">Photo: Missouri State University</span></div>
       <div class="award"><div class="y">2025</div><b>Certificate of Recognition</b><span>Academic Affairs Chair, Vanderbilt</span></div>
-      <div class="award"><img class="ph" src="images/award-msu-2021.jpg" alt="Sajal Islam holding the 2021 Certified Distance Educator Award, fist-bumping Dr. Robert Mayanovic" width="1200" height="675" loading="lazy" style="object-position:30% 50%"><div class="y">2021</div><b>Certified Distance Educator</b><span>Missouri State University, with Dr. Robert Mayanovic · <a href="https://blogs.missouristate.edu/physics/2021/05/18/making-an-impact-as-an-instructor/">story</a></span><span class="cr">Photo: Missouri State University</span></div>
       <div class="award"><div class="y">2021</div><b>Outstanding Teaching Assistant</b><span>Missouri State University · <a href="https://blogs.missouristate.edu/physics/2021/05/18/making-an-impact-as-an-instructor/">story</a></span></div>
     </div>
     <p style="margin-top:16px;color:var(--mute);font-size:15px">Travel grants: CERN (2023); Vanderbilt GLI (2023, 2024, 2025); Vanderbilt GSC (2023, 2024).</p>
