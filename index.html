@@ -110,6 +110,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .proj .f{display:inline-block;font-size:13px;font-weight:600;color:var(--acc);background:color-mix(in srgb,var(--acc) 10%,transparent);padding:3px 10px;border-radius:999px;margin-bottom:12px}
 .proj p{color:var(--mute);font-size:15px;margin:0}
 .proj.ms{grid-template-columns:repeat(2,minmax(0,1fr))}
+.proj.fut article{border-top:3px solid var(--ion)}
 .kit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .kit>div{border:1px solid var(--rule);border-radius:14px;padding:20px;background:var(--card)}
 .kit .plain li{font-size:15px;margin-bottom:6px}
@@ -144,6 +145,10 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .chip{font:500 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .tools input{font:16px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);flex:1 1 14em;max-width:22em;margin-left:auto}
+.pm2{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 28px;margin-bottom:26px;padding-bottom:20px;border-bottom:1px solid var(--rule)}
+.pm2 span{font-size:15px;color:var(--mute)}
+.pm2 b{font-family:Fraunces,Georgia,serif;font-size:34px;color:var(--ink);margin-right:6px}
+.pm2 small{flex-basis:100%;font-size:13px;color:var(--mute)}
 .yr{display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:24px;padding-block:8px}
 .yr>h2{font-size:44px;color:var(--rule);-webkit-text-stroke:1px var(--mute);align-self:start;position:sticky;top:84px}
 .paper{border:1px solid var(--rule);border-radius:14px;padding:18px 20px;margin-bottom:14px;background:var(--bg);transition:border-color .2s}
@@ -244,6 +249,7 @@ footer a{color:#cfe0e5}
       <div class="cta">
         <a class="btn main" href="#research">Explore my research</a>
         <a class="btn" href="#publications">Publications</a>
+        <a class="btn" href="Sajal_Islam_CV.pdf">Download CV (PDF)</a>
         <a class="btn" href="mailto:sajislam@iu.edu">sajislam@iu.edu</a>
       </div>
       </div>
@@ -260,6 +266,7 @@ footer a{color:#cfe0e5}
           <li><time>Oct 2026</time><div>New paper in <i>IEEE Transactions on Nuclear Science</i> on how ion LET and epitaxial thickness shape single-event effects in vertical GaN diodes.</div></li>
           <li><time>Sep 2026</time><div>Invited seminar at Missouri State University, my alma mater: "Radiation Effects and Reliability of Wide-Bandgap Semiconductor Devices for Space Applications."</div></li>
           <li><time>Aug 2026</time><div>First-author paper published in <i>IEEE TNS</i>: heavy-ion single-event effects in 6.5 kV and 10 kV SiC power MOSFETs.</div></li>
+          <li><time>Jul 2026</time><div>Presented new work on low-loss vertical β-Ga₂O₃ high-power diodes and heavy-ion SEB at IEEE NSREC in San Juan, Puerto Rico.</div></li>
           <li><time>Jun 2026</time><div>Paper in <i>IEEE Transactions on Device and Materials Reliability</i> on the trade-off between on-resistance and burnout thresholds in SiC devices.</div></li>
           <li><time>May 2026</time><div>Chaired the wide-bandgap session at the Single Event Effects (SEE) Symposium in San Diego.</div></li>
           <li><time>May 2026</time><div>Ph.D. in Interdisciplinary Materials Science conferred by Vanderbilt University.</div></li>
@@ -276,7 +283,7 @@ footer a{color:#cfe0e5}
         </div>
         <div class="go">
           <a href="#talks"><b>Talks</b><span><em id="nTalks"></em> presentations at NSREC, RADECS, DRC, CERN and more</span></a>
-          <a href="#awards"><b>Awards &amp; Service</b><span>IEEE NPSS Scholar, 30 peer reviews, leadership</span></a>
+          <a href="#awards"><b>Awards &amp; Service</b><span>IEEE NPSS Scholar, 47 peer reviews, leadership</span></a>
         </div>
       </div>
     </div>
@@ -347,6 +354,14 @@ footer a{color:#cfe0e5}
       </div>
       <div class="flow"><span>Irradiation tests</span><i>→</i><span>Failure datasets</span><i>→</i><span>AI models</span><i>→</i><span>Hardened designs</span></div>
     </div>
+    <h2 style="margin-top:56px">Where my research is going</h2>
+    <p style="max-width:46em">My goal is to build a research group that makes wide- and ultrawide-bandgap power electronics reliable enough to fly. I plan to pursue three connected directions:</p>
+    <div class="proj fut">
+      <article><span class="f">Direction 1</span><h3>Radiation-hard by design</h3><p>Turn what we have learned about single-event burnout and leakage into device structures (edge terminations, field plates, epitaxial design) that are hardened from the start, not tested and rejected after.</p></article>
+      <article><span class="f">Direction 2</span><h3>Predictive physics-based models</h3><p>Extend energy-based SEB and SELC models from SiC to GaN, β-Ga₂O₃ and emerging ultrawide-bandgap materials, so engineers can predict safe operating voltages before a device ever sees a beam.</p></article>
+      <article><span class="f">Direction 3</span><h3>Data-driven reliability</h3><p>Combine irradiation, defect and electrical data into open datasets that train AI models to predict degradation and failure, and use them to guide materials and device choices.</p></article>
+    </div>
+
     <h2 style="margin-top:56px">Core Materials Science Research</h2>
     <p style="max-width:46em">At Missouri State University (2019–2021), with Prof. Kartik Ghosh, I worked on thin films and heterostructures for energy and magnetic applications. My main project was a low-cost FTO/TiO₂/CuO/Au heterojunction solar cell.</p>
     <div class="proj ms">
@@ -372,10 +387,12 @@ footer a{color:#cfe0e5}
 <section class="view" id="v-publications">
   <div class="band"><div class="wrap"><h1>Publications</h1><p>Peer-reviewed work on single-event effects in SiC, GaN and β-Ga₂O₃ power devices. Full list on <a href="https://scholar.google.com/citations?user=xDAdckoAAAAJ&amp;hl=en" style="color:var(--cyan)">Google Scholar</a>.</p></div></div>
   <div class="sec"><div class="wrap">
+    <div class="pm2"><span><b>304</b> citations</span><span><b>9</b> h-index</span><span><b>9</b> i10-index</span><small>Google Scholar, Nov 2026 · Web of Science: 237 citations, h-index 8</small></div>
     <div class="tools" role="group" aria-label="Filter publications">
       <button class="chip" type="button" id="c-all" data-f="all" aria-pressed="true">All</button>
       <button class="chip" type="button" id="c-j" data-f="j" aria-pressed="false">Journal</button>
       <button class="chip" type="button" id="c-c" data-f="c" aria-pressed="false">Conference</button>
+      <button class="chip" type="button" id="c-p" data-f="p" aria-pressed="false">Preprint</button>
       <input id="q" type="search" placeholder="Search titles or co-authors" aria-label="Search publications">
     </div>
     <div id="pubs"></div>
@@ -421,6 +438,12 @@ footer a{color:#cfe0e5}
       <li><div class="d">2014</div><b>Senior Lecturer</b><span>Sara Academy, Dhaka</span></li>
       <li><div class="d">2013</div><b>Lecturer</b><span>Promise A+ Coaching, Dhaka</span></li>
     </ul>
+    <h2 style="margin-top:40px">Mentoring</h2>
+    <p style="max-width:46em">I have mentored graduate and undergraduate researchers in the lab, from first experiments to presentations and papers. Two of them:</p>
+    <div class="cards" style="margin-bottom:8px">
+      <div class="award"><div class="y">2020 – 2021 · Missouri State University</div><b>Bishwajite Karmakar</b><span>Graduate student. Co-authored our work on Al-doped ZnO nanoparticles (APS March Meeting 2021). Now in industry in Missouri.</span></div>
+      <div class="award"><div class="y">Summer 2024 · Vanderbilt University</div><b>Xianduo Zhao</b><span>Undergraduate researcher in radiation effects. Now pursuing a Ph.D. in radiation effects at Duke University.</span></div>
+    </div>
     <h2 style="margin-top:40px">Training others in the lab</h2>
     <p style="max-width:46em">At Missouri State I was responsible for maintaining the pulsed laser deposition system and running SQUID and SEM-EDS measurements for other departments (2019–2020), and I trained group members on PLD, laser-assisted CVD, XRD, SEM and SQUID (2020).</p>
   </div></div>
@@ -428,7 +451,7 @@ footer a{color:#cfe0e5}
 
 <!-- CV -->
 <section class="view" id="v-cv">
-  <div class="band"><div class="wrap"><h1>Curriculum vitae</h1><p>Experience, education and coursework.</p></div></div>
+  <div class="band"><div class="wrap"><h1>Curriculum vitae</h1><p>Experience, education and coursework. <a href="Sajal_Islam_CV.pdf" style="color:var(--cyan);font-weight:600">Download the full CV (PDF) ↓</a></p></div></div>
   <div class="sec"><div class="wrap">
     <div class="grid2">
       <div>
@@ -447,8 +470,8 @@ footer a{color:#cfe0e5}
         <figure class="grad"><img src="images/graduation.jpg" alt="Sajal Islam in Vanderbilt doctoral regalia holding his diploma" width="900" height="1199" loading="lazy"><figcaption>Ph.D. commencement, Vanderbilt University, 2026</figcaption></figure>
         <h2>Education</h2>
         <ul class="tl">
-          <li class="hot"><div class="d">2026</div><b>Ph.D., Interdisciplinary Materials Science</b><span>Vanderbilt University · Advisor: Prof. Ronald D. Schrimpf</span></li>
-          <li><div class="d">2021</div><b>M.S., Materials Science</b><span>Missouri State University · TiO₂/CuO heterojunction solar cells</span></li>
+          <li class="hot"><div class="d">2026</div><b>Ph.D., Interdisciplinary Materials Science</b><span>Vanderbilt University · Advisor: Prof. Ronald D. Schrimpf<br>Dissertation: <a href="https://ir.vanderbilt.edu/items/84c054e5-0713-4653-96fc-fd899d07311f"><i>Enhancing Reliability in Ga₂O₃, GaN, and SiC Wide-Bandgap Semiconductor Devices Through Structural Design Improvement and Radiation Effects Analysis</i></a></span></li>
+          <li><div class="d">2021</div><b>M.S., Materials Science</b><span>Missouri State University · Advisor: Prof. Kartik Ghosh<br>Thesis: <a href="https://bearworks.missouristate.edu/theses/3687/"><i>Simulation and Fabrication of All Oxide-Based ITO/TiO₂/CuO/Au Heterostructure for Solar Cell Applications</i></a></span></li>
           <li><div class="d">2017</div><b>B.Sc., Electrical &amp; Electronic Engineering</b><span>Primeasia University, Dhaka</span></li>
         </ul>
         <h3 style="margin-top:20px">Selected graduate coursework</h3>
@@ -485,7 +508,7 @@ footer a{color:#cfe0e5}
     <div class="cols3" style="margin-top:40px">
       <div>
         <h2>Peer review</h2>
-        <p><b style="font-family:Fraunces,Georgia,serif;font-size:40px;color:var(--hot)">30</b> verified reviews (Web of Science, Dec 2025) for <i>IEEE Trans. Nuclear Science</i>, <i>IEEE Trans. Electron Devices</i>, <i>IEEE Trans. Device and Materials Reliability</i>, <i>IEEE Electron Device Letters</i> and <i>Micro and Nanostructures</i>.</p>
+        <p><b style="font-family:Fraunces,Georgia,serif;font-size:40px;color:var(--hot)">47</b> verified reviews (<a href="https://www.webofscience.com/wos/author/record/JKI-8821-2023">Web of Science</a>, Nov 2026) for <i>IEEE Trans. Nuclear Science</i>, <i>IEEE Trans. Electron Devices</i>, <i>IEEE Trans. Device and Materials Reliability</i>, <i>IEEE Electron Device Letters</i> and <i>Micro and Nanostructures</i>.</p>
       </div>
       <div>
         <h2>Leadership</h2>
@@ -523,16 +546,19 @@ footer a{color:#cfe0e5}
       <a href="https://scholar.google.com/citations?user=xDAdckoAAAAJ&amp;hl=en"><b>Google Scholar</b><span>Publications and citations</span></a>
       <a href="https://www.linkedin.com/in/sajal-islam/"><b>LinkedIn</b><span>linkedin.com/in/sajal-islam</span></a>
       <a href="https://www.researchgate.net/profile/Sajal-Islam-2"><b>ResearchGate</b><span>Papers and preprints</span></a>
+      <a href="https://orcid.org/0000-0003-2648-2549"><b>ORCID</b><span>0000-0003-2648-2549</span></a>
+      <a href="https://www.webofscience.com/wos/author/record/JKI-8821-2023"><b>Web of Science</b><span>ResearcherID JKI-8821-2023</span></a>
     </div>
   </div></div>
 </section>
 </main>
 
-<footer><div class="wrap"><span>© 2026 Sajal Islam · Updated November 2026</span><span><a href="mailto:sajislam@iu.edu">sajislam@iu.edu</a> · <a href="https://scholar.google.com/citations?user=xDAdckoAAAAJ&amp;hl=en">Scholar</a> · <a href="https://www.linkedin.com/in/sajal-islam/">LinkedIn</a></span></div></footer>
+<footer><div class="wrap"><span>© 2026 Sajal Islam · Updated November 2026</span><span><a href="mailto:sajislam@iu.edu">sajislam@iu.edu</a> · <a href="https://scholar.google.com/citations?user=xDAdckoAAAAJ&amp;hl=en">Scholar</a> · <a href="https://www.linkedin.com/in/sajal-islam/">LinkedIn</a> · <a href="https://orcid.org/0000-0003-2648-2549">ORCID</a></span></div></footer>
 
 <script>
 {
 const pubs = [
+  {y:0,t:"Single-Event Leakage Current and Single-Event Burnout in High-Voltage GaN and SiC PiN Diodes: A Comparative Analysis",a:"G. M. Mayberry, X. Zhao, H. Gingold, P. Maloney, S. Islam, A. Sengupta, X. Shen, et al.",v:"Preprint, Engineering Archive (engrXiv)",u:"https://engrxiv.org/preprint/view/7656",k:"p"},
   {y:2026,t:"Influence of Ion LET and Epitaxial Thickness on Single-Event Effects in Homojunction GaN Vertical Diodes",a:"A. S. Senarath, S. Islam, A. Sengupta, O. Meilander, J. M. Osheroff, T. Anderson, et al.",v:"IEEE Trans. Nucl. Sci., vol. 73, pp. 4023–4030, Oct. 2026",d:"10.1109/TNS.2026.3725651",k:"j",n:1},
   {y:2026,t:"Comparative Radiation Responses of AlGaN/GaN FinFETs and Planar Devices",a:"T.-F. K. Liu, H. Lee, S. Islam, E. X. Zhang, R. A. Reed, R. D. Schrimpf, S. Rajan, D. M. Fleetwood",v:"IEEE Trans. Nucl. Sci., early access, 2026",d:"10.1109/TNS.2026.3743048",k:"j",n:1},
   {y:2026,t:"Heavy Ion Induced Single Event Effects in 6.5 and 10 kV SiC Power MOSFETs and Correlation to the SELC and SEB Depletion Capacitance Energy Models",a:"S. Islam, A. Sengupta, D. R. Ball, J. M. Osheroff, A. L. Sternberg, K. F. Galloway, A. F. Witulski, S. L. Kosier, R. D. Schrimpf",v:"IEEE Trans. Nucl. Sci., vol. 73, pp. 2897–2905, Aug. 2026",d:"10.1109/TNS.2026.3714726",k:"j",n:1},
@@ -555,6 +581,7 @@ const invited = [
   ["Nov 2025","Toward Reliable WBG Devices: Structural Optimization and Radiation-Effect Insights","IU CREATE Seminar, Indiana University Bloomington"]
 ];
 const orals = [
+  ["Jul 2026","Low-Loss Vertical β-Ga₂O₃ High-Power Diodes With Engineered Contacts: Heavy-Ion Induced SEB Assessment and Field-Plate Effects","IEEE NSREC, San Juan, Puerto Rico"],
   ["Aug 2025","When Ions Strike: LET and Epitaxial Thickness in Vertical Homojunction GaN Diodes","NASA NEPP Electronics Technology Workshop"],
   ["May 2025","Ion-Induced Single Event Effects in 6.5 kV and 10 kV SiC MOSFETs","ROCS / CS MANTECH, New Orleans"],
   ["Sep 2024","Epitaxial Layer Thickness and Heavy Ion-Induced SEB in Vertical β-Ga₂O₃ Diodes","RADECS, Canary Islands, Spain"],
@@ -591,11 +618,11 @@ const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;");
 const me = a => esc(a).replace(/S\. Islam/, "<b>S. Islam</b>");
 
 /* stats */
-const pubd = pubs;
+const pubd = pubs.filter(p => p.k !== "p");
 document.getElementById("stats").innerHTML = [
   [pubd.length, "peer-reviewed papers"],
   [invited.length + orals.length + posters.length, "talks and posters"],
-  [30, "peer reviews for IEEE journals"],
+  [47, "verified peer reviews for IEEE journals"],
   ["2026", "IEEE NPSS Graduate Scholar"]
 ].map(s => `<div><b>${s[0]}</b><span>${s[1]}</span></div>`).join("");
 document.getElementById("nTalks").textContent = invited.length + orals.length + posters.length;
@@ -608,9 +635,9 @@ const renderPubs = () => {
   const list = pubs.filter(p => (filt === "all" || p.k === filt) && (!q || (p.t + " " + p.a).toLowerCase().includes(q)));
   if (!list.length) { pubBox.innerHTML = '<p class="empty">No papers match that search.</p>'; return; }
   const groups = [...new Set(list.map(p => p.y))];
-  pubBox.innerHTML = groups.map(y => `<div class="yr"><h2>${y}</h2><div>${list.filter(p => p.y === y).map(p => `
+  pubBox.innerHTML = groups.map(y => `<div class="yr"><h2>${y || "Preprints"}</h2><div>${list.filter(p => p.y === y).map(p => `
     <article class="paper"><span class="t">${esc(p.t)}</span><span class="a">${me(p.a)}</span>
-      <div class="m"><span class="v">${esc(p.v)}</span>${p.n ? '<span class="pill new">New</span>' : ''}${p.k === "c" ? '<span class="pill cf">Conference</span>' : ''}${p.d ? `<a class="doi" href="https://doi.org/${p.d}">DOI ↗</a>` : ''}</div></article>`).join("")}</div></div>`).join("");
+      <div class="m"><span class="v">${esc(p.v)}</span>${p.n ? '<span class="pill new">New</span>' : ''}${p.k === "c" ? '<span class="pill cf">Conference</span>' : ''}${p.k === "p" ? '<span class="pill cf">Preprint</span>' : ''}${p.d ? `<a class="doi" href="https://doi.org/${p.d}">DOI ↗</a>` : ''}${p.u ? `<a class="doi" href="${p.u}">Read ↗</a>` : ''}</div></article>`).join("")}</div></div>`).join("");
 };
 document.querySelectorAll(".chip").forEach(b => b.addEventListener("click", () => {
   document.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x === b));
