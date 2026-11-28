@@ -169,6 +169,12 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .tl b{display:block;font-size:16.5px;line-height:1.4}
 .tl span{color:var(--mute);font-size:15px}
 .inv{font-size:12.5px;font-weight:600;padding:1px 8px;border-radius:999px;background:var(--ion);color:#fff;margin-left:6px;vertical-align:2px}
+.itks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:36px}
+.itk{border-radius:16px;padding:22px;background:linear-gradient(140deg,#7a1f45,#0a1a1f);color:#fff}
+.itk .d{font-size:14px;font-weight:600;color:#ffb3c8}
+.itk b{display:block;font-family:Fraunces,Georgia,serif;font-size:20px;line-height:1.25;margin:6px 0 8px}
+.itk span{font-size:15px;color:#e7cbd5}
+@media(max-width:700px){.itks{grid-template-columns:minmax(0,1fr)}}
 .map{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:36px}
 .map span{border-radius:12px;padding:12px 16px;background:var(--card);border:1px solid var(--rule);font-size:15px}
 .map b{font-family:Fraunces,Georgia,serif;font-size:22px;display:block;line-height:1.1}
@@ -252,8 +258,10 @@ footer a{color:#cfe0e5}
         <h2>News</h2>
         <ul class="news">
           <li><time>Oct 2026</time><div>New paper in <i>IEEE Transactions on Nuclear Science</i> on how ion LET and epitaxial thickness shape single-event effects in vertical GaN diodes.</div></li>
+          <li><time>Sep 2026</time><div>Invited seminar at Missouri State University, my alma mater: "Radiation Effects and Reliability of Wide-Bandgap Semiconductor Devices for Space Applications."</div></li>
           <li><time>Aug 2026</time><div>First-author paper published in <i>IEEE TNS</i>: heavy-ion single-event effects in 6.5 kV and 10 kV SiC power MOSFETs.</div></li>
           <li><time>Jun 2026</time><div>Paper in <i>IEEE Transactions on Device and Materials Reliability</i> on the trade-off between on-resistance and burnout thresholds in SiC devices.</div></li>
+          <li><time>May 2026</time><div>Chaired the wide-bandgap session at the Single Event Effects (SEE) Symposium in San Diego.</div></li>
           <li><time>May 2026</time><div>Ph.D. in Interdisciplinary Materials Science conferred by Vanderbilt University.</div></li>
           <li><time>Apr 2026</time><div>Received the <a href="https://www.vanderbilt.edu/vinse/2026/04/02/ims-2026-ph-d-graduate-sajal-islam-wins-ieee-npss-graduate-scholarship-award/">IEEE NPSS Graduate Scholarship Award</a>. Listed among the <a href="https://ieee-npss.org/awards/2026-award-winners/">2026 IEEE NPSS award winners</a>.</div></li>
           <li><time>Mar 2026</time><div>Joined IU-CREATE at Indiana University Bloomington as a Postdoctoral Fellow.</div></li>
@@ -378,6 +386,8 @@ footer a{color:#cfe0e5}
 <section class="view" id="v-talks">
   <div class="band"><div class="wrap"><h1>Talks &amp; presentations</h1><p>Invited, oral and poster presentations at the main radiation-effects and device conferences.</p></div></div>
   <div class="sec"><div class="wrap">
+    <h2>Invited talks</h2>
+    <div class="itks" id="invited"></div>
     <div class="map" id="venues"></div>
     <div class="grid2">
       <div><h2>Oral presentations</h2><ul class="tl" id="orals"></ul></div>
@@ -469,7 +479,7 @@ footer a{color:#cfe0e5}
       <div class="award"><img class="ph" src="images/award-nanoday-2023.jpg" alt="Sajal Islam receiving the Fan Favorite Poster Award certificate on stage at VINSE NanoDay" width="650" height="469" loading="lazy" style="object-position:50% 35%"><div class="y">2023</div><b>Fan Favorite Poster Award</b><span>VINSE NanoDay, Vanderbilt · <a href="https://my.vanderbilt.edu/vinsenews/2023/12/2023-nanoday-poster-award-winners/">news</a></span><span class="cr">Photo: Vanderbilt University</span></div>
       <div class="award"><div class="y">2025</div><b>Certificate of Recognition</b><span>Academic Affairs Chair, Vanderbilt</span></div>
       <div class="award"><img class="ph" src="images/award-msu-2021.jpg" alt="Sajal Islam holding the 2021 Certified Distance Educator Award, fist-bumping Dr. Robert Mayanovic" width="1200" height="675" loading="lazy" style="object-position:30% 50%"><div class="y">2021</div><b>Certified Distance Educator</b><span>Missouri State University, with Dr. Robert Mayanovic · <a href="https://blogs.missouristate.edu/physics/2021/05/18/making-an-impact-as-an-instructor/">story</a></span><span class="cr">Photo: Missouri State University</span></div>
-      <div class="award"><div class="y">2021</div><b>Outstanding Teaching Assistant</b><span>Missouri State University</span></div>
+      <div class="award"><div class="y">2021</div><b>Outstanding Teaching Assistant</b><span>Missouri State University · <a href="https://blogs.missouristate.edu/physics/2021/05/18/making-an-impact-as-an-instructor/">story</a></span></div>
     </div>
     <p style="margin-top:16px;color:var(--mute);font-size:15px">Travel grants: CERN (2023); Vanderbilt GLI (2023, 2024, 2025); Vanderbilt GSC (2023, 2024).</p>
     <div class="cols3" style="margin-top:40px">
@@ -490,6 +500,7 @@ footer a{color:#cfe0e5}
       <div>
         <h2>Service</h2>
         <ul class="plain">
+          <li>Session Chair, Wide-Bandgap session<span>Single Event Effects (SEE) Symposium, San Diego, May 2026</span></li>
           <li>Poster judge, VIRAL Symposium<span>Vanderbilt, 2023</span></li>
           <li>Poster judge, VINSE NanoDay<span>Vanderbilt, 2024</span></li>
           <li>Event Chair, Bangladeshi Student Association<span>2022–23</span></li>
@@ -539,8 +550,11 @@ const pubs = [
   {y:2023,t:"Single-Event Burnout by Cf-252 Irradiation in Vertical β-Ga₂O₃ Diodes with Pt and PtOx Schottky Contacts and High Permittivity Dielectric Field Plate",a:"S. Islam, A. S. Senarath, A. Sengupta, E. X. Zhang, D. R. Ball, D. M. Fleetwood, et al.",v:"Device Research Conference (DRC), Santa Barbara, CA, Jun. 2023",d:"10.1109/DRC58590.2023.10187004",k:"c"},
   {y:2023,t:"Low-Energy Ion-Induced Single-Event Burnout in Gallium Oxide Schottky Diodes",a:"R. Cadena, D. R. Ball, E. X. Zhang, S. Islam, A. S. Senarath, M. W. McCurdy, et al.",v:"IEEE Trans. Nucl. Sci., vol. 70, no. 4, pp. 363–369, Apr. 2023",k:"j"}
 ];
+const invited = [
+  ["Sep 2026","Radiation Effects and Reliability of Wide-Bandgap Semiconductor Devices for Space Applications","Department of Physics, Astronomy & Materials Science (PAMS) Seminar, Missouri State University · my alma mater"],
+  ["Nov 2025","Toward Reliable WBG Devices: Structural Optimization and Radiation-Effect Insights","IU CREATE Seminar, Indiana University Bloomington"]
+];
 const orals = [
-  ["Nov 2025","Toward Reliable WBG Devices: Structural Optimization and Radiation-Effect Insights","IU CREATE Seminar, Indiana University",1],
   ["Aug 2025","When Ions Strike: LET and Epitaxial Thickness in Vertical Homojunction GaN Diodes","NASA NEPP Electronics Technology Workshop"],
   ["May 2025","Ion-Induced Single Event Effects in 6.5 kV and 10 kV SiC MOSFETs","ROCS / CS MANTECH, New Orleans"],
   ["Sep 2024","Epitaxial Layer Thickness and Heavy Ion-Induced SEB in Vertical β-Ga₂O₃ Diodes","RADECS, Canary Islands, Spain"],
@@ -580,11 +594,11 @@ const me = a => esc(a).replace(/S\. Islam/, "<b>S. Islam</b>");
 const pubd = pubs;
 document.getElementById("stats").innerHTML = [
   [pubd.length, "peer-reviewed papers"],
-  [orals.length + posters.length, "talks and posters"],
+  [invited.length + orals.length + posters.length, "talks and posters"],
   [30, "peer reviews for IEEE journals"],
   ["2026", "IEEE NPSS Graduate Scholar"]
 ].map(s => `<div><b>${s[0]}</b><span>${s[1]}</span></div>`).join("");
-document.getElementById("nTalks").textContent = orals.length + posters.length;
+document.getElementById("nTalks").textContent = invited.length + orals.length + posters.length;
 
 /* publications */
 let filt = "all", query = "";
@@ -607,6 +621,7 @@ renderPubs();
 
 /* talks */
 const rows = arr => arr.map(r => `<li class="${r[3] ? "hot" : ""}"><div class="d">${r[0]}</div><b>${esc(r[1])}${r[3] ? '<span class="inv">Invited</span>' : ''}</b><span>${esc(r[2])}</span></li>`).join("");
+document.getElementById("invited").innerHTML = invited.map(r => `<article class="itk"><div class="d">${r[0]}</div><b>${esc(r[1])}</b><span>${esc(r[2])}</span></article>`).join("");
 document.getElementById("orals").innerHTML = rows(orals);
 document.getElementById("posters").innerHTML = rows(posters);
 document.getElementById("contrib").innerHTML = rows(contrib);
