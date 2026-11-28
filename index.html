@@ -180,9 +180,12 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .itk b{display:block;font-family:Fraunces,Georgia,serif;font-size:20px;line-height:1.25;margin:6px 0 8px}
 .itk span{font-size:15px;color:#e7cbd5}
 @media(max-width:700px){.itks{grid-template-columns:minmax(0,1fr)}}
-.map{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:36px}
+.map{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:36px}
+@media(max-width:900px){.map{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.map{grid-template-columns:minmax(0,1fr)}}
 .map span{border-radius:12px;padding:12px 16px;background:var(--card);border:1px solid var(--rule);font-size:15px}
 .map b{font-family:Fraunces,Georgia,serif;font-size:22px;display:block;line-height:1.1}
+.map i{display:block;font-style:normal;font-size:14px;color:var(--mute);margin-top:2px}
 details{border:1px solid var(--rule);border-radius:14px;padding:0 20px;margin-top:28px}
 summary{cursor:pointer;font-weight:600;min-height:52px;display:flex;align-items:center}
 details[open]{padding-bottom:12px}
@@ -579,41 +582,41 @@ const pubs = [
   {y:2023,t:"Low-Energy Ion-Induced Single-Event Burnout in Gallium Oxide Schottky Diodes",a:"R. Cadena, D. R. Ball, E. X. Zhang, S. Islam, A. S. Senarath, M. W. McCurdy, et al.",v:"IEEE Trans. Nucl. Sci., vol. 70, no. 4, pp. 363–369, Apr. 2023",k:"j"}
 ];
 const invited = [
-  ["Sep 2026","Radiation Effects and Reliability of Wide-Bandgap Semiconductor Devices for Space Applications","Department of Physics, Astronomy & Materials Science (PAMS) Seminar, Missouri State University · my alma mater"],
-  ["Nov 2025","Toward Reliable WBG Devices: Structural Optimization and Radiation-Effect Insights","IU CREATE Seminar, Indiana University Bloomington"]
+  ["Sep 2026","Radiation Effects and Reliability of Wide-Bandgap Semiconductor Devices for Space Applications","PAMS Seminar, Missouri State University, Springfield, MO · my alma mater"],
+  ["Nov 2025","Toward Reliable WBG Devices: Structural Optimization and Radiation-Effect Insights","IU-CREATE Seminar, Indiana University, Bloomington, IN"]
 ];
 const orals = [
-  ["Jul 2026","Low-Loss Vertical β-Ga₂O₃ High-Power Diodes With Engineered Contacts: Heavy-Ion Induced SEB Assessment and Field-Plate Effects","IEEE NSREC, San Juan, Puerto Rico"],
-  ["Aug 2025","When Ions Strike: LET and Epitaxial Thickness in Vertical Homojunction GaN Diodes","NASA NEPP Electronics Technology Workshop"],
-  ["May 2025","Ion-Induced Single Event Effects in 6.5 kV and 10 kV SiC MOSFETs","ROCS / CS MANTECH, New Orleans"],
+  ["Jul 2026","Low-Loss Vertical β-Ga₂O₃ High-Power Diodes With Engineered Contacts: Heavy-Ion Induced SEB Assessment and Field-Plate Effects","IEEE NSREC, San Juan, PR"],
+  ["Aug 2025","When Ions Strike: LET and Epitaxial Thickness in Vertical Homojunction GaN Diodes","NASA NEPP Electronics Technology Workshop, Greenbelt, MD"],
+  ["May 2025","Ion-Induced Single Event Effects in 6.5 kV and 10 kV SiC MOSFETs","ROCS Workshop / CS MANTECH, New Orleans, LA"],
   ["Sep 2024","Epitaxial Layer Thickness and Heavy Ion-Induced SEB in Vertical β-Ga₂O₃ Diodes","RADECS, Canary Islands, Spain"],
-  ["Nov 2023","Improvement of SEB Threshold in β-Ga₂O₃ Schottky Diodes","G-RADNEXT Workshop, CERN, Geneva"],
-  ["Jul 2023","SEB in Vertical β-Ga₂O₃ Diodes with Pt/PtOx Contacts and High-k Field Plates","IEEE NSREC, Kansas City"],
-  ["Jun 2023","SEB by Cf-252 Irradiation in Vertical Ga₂O₃ Diodes","Device Research Conference, Santa Barbara"],
-  ["May 2023","SEB in β-Ga₂O₃ Schottky Diodes under Low-Energy Ion Irradiation","Reliability of Compound Semiconductors Workshop, Orlando"],
-  ["Dec 2022","Operation of SiC Power Diodes under Lunar Night Temperatures","NASA Surviving the Night Workshop, Glenn Research Center"],
-  ["Apr 2021","TiO₂–CuO Heterostructure for Cost-Effective Solar Cells","MRS Spring Meeting"],
-  ["Mar 2021","Cost-Effective FTO/TiO₂/CuO/Au Heterojunction Solar Cell","APS March Meeting"],
-  ["Oct 2020","TiO₂–CuO Heterostructure for Solar Cell Applications","Missouri State University Seminar"]
+  ["Nov 2023","Improvement of SEB Threshold in β-Ga₂O₃ Schottky Diodes","G-RADNEXT Workshop, CERN, Geneva, Switzerland"],
+  ["Jul 2023","SEB in Vertical β-Ga₂O₃ Diodes with Pt/PtOx Contacts and High-k Field Plates","IEEE NSREC, Kansas City, MO"],
+  ["Jun 2023","SEB by Cf-252 Irradiation in Vertical Ga₂O₃ Diodes","Device Research Conference (DRC), Santa Barbara, CA"],
+  ["May 2023","SEB in β-Ga₂O₃ Schottky Diodes under Low-Energy Ion Irradiation","ROCS Workshop, Orlando, FL"],
+  ["Dec 2022","Operation of SiC Power Diodes under Lunar Night Temperatures","NASA Surviving the Night Workshop, Glenn Research Center, Cleveland, OH"],
+  ["Apr 2021","TiO₂–CuO Heterostructure for Cost-Effective Solar Cells","MRS Spring Meeting (virtual)"],
+  ["Mar 2021","Cost-Effective FTO/TiO₂/CuO/Au Heterojunction Solar Cell","APS March Meeting (virtual)"],
+  ["Oct 2020","TiO₂–CuO Heterostructure for Solar Cell Applications","PAMS Seminar, Missouri State University, Springfield, MO"]
 ];
 const posters = [
   ["Dec 2025","SEE in 6.5 kV and 10 kV SiC MOSFETs and Depletion Capacitance Energy Models","Radiation Damage of Electronics Review, Washington, DC"],
   ["Sep 2025","SEE in 6.5 kV and 10 kV SiC MOSFETs and SELC/SEB Energy Models","RADECS, Antwerp, Belgium"],
-  ["Oct 2024","Role of Epitaxial Layer Thickness in SEB of β-Ga₂O₃ Diodes","Radiation Damage of Electronics Review"],
-  ["Dec 2023","SEB in Vertical β-Ga₂O₃ Diodes with Pt/PtOx Contacts","VINSE NanoDay · Fan Favorite award"],
+  ["Oct 2024","Role of Epitaxial Layer Thickness in SEB of β-Ga₂O₃ Diodes","Radiation Damage of Electronics Review, Albuquerque, NM"],
+  ["Dec 2023","SEB in Vertical β-Ga₂O₃ Diodes with Pt/PtOx Contacts","VINSE NanoDay, Vanderbilt University, Nashville, TN · Fan Favorite award"],
   ["Nov 2023","SEB in Vertical β-Ga₂O₃ Diodes with Pt/PtOx Contacts","Radiation Damage of Electronics Review, Washington, DC"],
-  ["Apr 2023","Radiation Effects in Structurally Improved Ga₂O₃ Power Devices","ECE Day, Vanderbilt"],
-  ["Nov 2021","Pulsed-Laser Charge Generation in an Epitaxial Silicon Diode","VINSE NanoDay, Vanderbilt"]
+  ["Apr 2023","Radiation Effects in Structurally Improved Ga₂O₃ Power Devices","ECE Day, Vanderbilt University, Nashville, TN"],
+  ["Nov 2021","Pulsed-Laser Charge Generation in an Epitaxial Silicon Diode","VINSE NanoDay, Vanderbilt University, Nashville, TN"]
 ];
 const contrib = [
-  ["Jul 2025","Ion LET and Epitaxial Thickness in Homojunction GaN Vertical Diodes","NSREC, Nashville · A. S. Senarath"],
-  ["Jul 2025","Epitaxial Doping Dependence of SELC in SiC Power Devices","NSREC, Nashville · A. Sengupta"],
-  ["Sep 2024","Heavy Ion-Induced SELC and Burnout in GaN PIN Diodes","RADECS, Canary Islands · A. S. Senarath"],
-  ["Sep 2023","SEE in Heavy-Ion Irradiated 3 kV SiC Charge-Balanced Devices","RADECS, Toulouse · A. Sengupta"],
-  ["Jul 2023","LET and Voltage Dependence of SEB and SELC in SiC Devices","NSREC, Kansas City · A. Sengupta"],
-  ["Jul 2022","Low-Energy Ion-Induced SEB in Ga₂O₃ Schottky Diodes","NSREC, Provo · R. Cadena"],
-  ["Mar 2021","CuO–Cu₂O Phase Mixture for Solar Cells","APS March Meeting · R. A. Shams"],
-  ["Mar 2021","Al-doped ZnO Nanoparticles","APS March Meeting · B. Karmakar"]
+  ["Jul 2025","Ion LET and Epitaxial Thickness in Homojunction GaN Vertical Diodes","IEEE NSREC, Nashville, TN · presented by A. S. Senarath"],
+  ["Jul 2025","Epitaxial Doping Dependence of SELC in SiC Power Devices","IEEE NSREC, Nashville, TN · presented by A. Sengupta"],
+  ["Sep 2024","Heavy Ion-Induced SELC and Burnout in GaN PIN Diodes","RADECS, Canary Islands, Spain · presented by A. S. Senarath"],
+  ["Sep 2023","SEE in Heavy-Ion Irradiated 3 kV SiC Charge-Balanced Devices","RADECS, Toulouse, France · presented by A. Sengupta"],
+  ["Jul 2023","LET and Voltage Dependence of SEB and SELC in SiC Devices","IEEE NSREC, Kansas City, MO · presented by A. Sengupta"],
+  ["Jul 2022","Low-Energy Ion-Induced SEB in Ga₂O₃ Schottky Diodes","IEEE NSREC, Provo, UT · presented by R. Cadena"],
+  ["Mar 2021","CuO–Cu₂O Phase Mixture for Solar Cells","APS March Meeting (virtual) · presented by R. A. Shams"],
+  ["Mar 2021","Al-doped ZnO Nanoparticles","APS March Meeting (virtual) · presented by B. Karmakar"]
 ];
 
 const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;");
@@ -654,7 +657,7 @@ document.getElementById("invited").innerHTML = invited.map(r => `<article class=
 document.getElementById("orals").innerHTML = rows(orals);
 document.getElementById("posters").innerHTML = rows(posters);
 document.getElementById("contrib").innerHTML = rows(contrib);
-document.getElementById("venues").innerHTML = [["NSREC","IEEE Nuclear & Space Radiation Effects"],["RADECS","Spain · Belgium · France"],["CERN","G-RADNEXT, Geneva"],["DRC","Device Research Conference"],["NASA","NEPP · Glenn Research Center"],["MRS · APS","Materials and physics meetings"]].map(v => `<span><b>${v[0]}</b>${v[1]}</span>`).join("");
+document.getElementById("venues").innerHTML = [["NSREC","IEEE Nuclear and Space Radiation Effects Conference","Kansas City, MO · San Juan, PR"],["RADECS","Radiation and its Effects on Components and Systems Conference","Canary Islands, Spain · Antwerp, Belgium"],["G-RADNEXT","Workshop on radiation hardness testing, held at CERN","Geneva, Switzerland"],["DRC","Device Research Conference","Santa Barbara, CA"],["NASA","NEPP Electronics Technology Workshop · Surviving the Night Workshop","Greenbelt, MD · Cleveland, OH"],["MRS · APS","MRS Spring Meeting · APS March Meeting","Virtual, 2021"]].map(v => `<span><b>${v[0]}</b>${v[1]}<i>${v[2]}</i></span>`).join("");
 
 /* router */
 const views = ["home","research","publications","talks","teaching","awards","cv","contact"];
