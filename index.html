@@ -181,6 +181,10 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .itk span{font-size:15px;color:#e7cbd5}
 @media(max-width:700px){.itks{grid-template-columns:minmax(0,1fr)}}
 .vnote{color:var(--mute);margin:-6px 0 16px;font-size:15px}
+.cur{display:flex;gap:18px;align-items:flex-start;border:1px solid var(--rule);border-left:5px solid var(--hot);background:linear-gradient(90deg,rgba(214,51,108,.06),transparent 70%);border-radius:12px;padding:18px 22px}
+.cur b{display:block;font-family:Fraunces,Georgia,serif;font-size:20px;line-height:1.25;color:var(--ink);margin:4px 0 4px}
+.cur .m{font-size:15px;color:var(--mute)}
+.tag{display:inline-block;font:600 12px Inter,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--hot);border:1px solid var(--hot);border-radius:999px;padding:2px 9px}
 .map{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:36px}
 @media(max-width:900px){.map{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.map{grid-template-columns:minmax(0,1fr)}}
@@ -515,17 +519,15 @@ footer a{color:#cfe0e5}
       <div class="award"><div class="y">2021</div><b>Outstanding Teaching Assistant</b><span>Missouri State University · <a href="https://blogs.missouristate.edu/physics/2021/05/18/making-an-impact-as-an-instructor/">story</a></span></div>
     </div>
     <p style="margin-top:16px;color:var(--mute);font-size:15px">Travel grants: CERN (2023); Vanderbilt GLI (2023, 2024, 2025); Vanderbilt GSC (2023, 2024).</p>
-    <h2 style="margin-top:40px">Current service</h2>
-    <div class="itks" style="grid-template-columns:minmax(0,1fr);margin-bottom:0">
-      <article class="itk"><div class="d">Current · Indiana University Bloomington</div><b>Faculty Advisor, Bangladesh Student Association</b><span>Advising the student organization and its executive board · <a href="https://bdsaiu.github.io/executive/" style="color:#fff">BDSA executive page</a></span></article>
-    </div>
-    <div class="cols3" style="margin-top:40px">
+    <h2 style="margin-top:48px">Service &amp; leadership</h2>
+    <div class="cur"><div><span class="tag">Current</span><b>Faculty Advisor, Bangladesh Student Association</b><div class="m">Indiana University Bloomington · advising the student organization and its executive board · <a href="https://bdsaiu.github.io/executive/">BDSA executive page</a></div></div></div>
+    <div class="cols3" style="margin-top:28px">
       <div>
-        <h2>Peer review</h2>
+        <h3>Peer review</h3>
         <p><b style="font-family:Fraunces,Georgia,serif;font-size:40px;color:var(--hot)">47</b> verified reviews (<a href="https://www.webofscience.com/wos/author/record/JKI-8821-2023">Web of Science</a>, Nov 2026) for <i>IEEE Trans. Nuclear Science</i>, <i>IEEE Trans. Electron Devices</i>, <i>IEEE Trans. Device and Materials Reliability</i>, <i>IEEE Electron Device Letters</i> and <i>Micro and Nanostructures</i>.</p>
       </div>
       <div>
-        <h2>Leadership in graduate school</h2>
+        <h3>Leadership in graduate school</h3>
         <ul class="plain">
           <li>Academic Co-Vice President, Graduate Student Council<span>2024–25 · organized 3 Minute Thesis; raised travel grants from $500 to $1,000</span></li>
           <li>President, ECE Student Association<span>2024–25 · co-founder and secretary 2022–24</span></li>
@@ -535,7 +537,7 @@ footer a{color:#cfe0e5}
         </ul>
       </div>
       <div>
-        <h2>Service</h2>
+        <h3>Service</h3>
         <ul class="plain">
           <li>Session Chair, Wide-Bandgap session<span>Single Event Effects (SEE) Symposium and SoCs for Space Workshop (SEE/SoCS 2026), San Diego, May 2026</span></li>
           <li>Poster judge, VIRAL Symposium<span>Vanderbilt, 2023</span></li>
