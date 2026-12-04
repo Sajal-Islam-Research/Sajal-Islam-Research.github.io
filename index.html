@@ -96,7 +96,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .band p{color:#cfe0e5;font-size:18px;max-width:40em;margin:0}
 
 /* research */
-.els{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:8px 0 40px}
+.els{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin:8px 0 40px}
 .el{border-radius:16px;padding:22px;color:#fff;position:relative;min-height:230px;display:flex;flex-direction:column}
 .el .sym{font-family:Fraunces,Georgia,serif;font-size:52px;line-height:1;margin:6px 0 6px}
 .el .eg{font-size:14px;opacity:.85}
@@ -104,6 +104,9 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .el p{font-size:15px;margin:auto 0 0;opacity:.95;padding-top:12px}
 .el:nth-child(1){background:linear-gradient(150deg,#16424d,#0a1a1f)}
 .el:nth-child(2){background:linear-gradient(150deg,#2b3a78,#0f1530)}
+.el:nth-child(4){background:linear-gradient(150deg,#5a4512,#1d160a)}
+.el .sym.sm{font-size:25px;margin:16px 0 8px;white-space:nowrap}
+@media(max-width:1100px) and (min-width:901px){.els{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .el:nth-child(3){background:linear-gradient(150deg,#7a1f45,#22101c)}
 .proj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .proj article{border:1px solid var(--rule);border-radius:14px;padding:22px;background:var(--bg)}
@@ -305,7 +308,7 @@ footer a{color:#cfe0e5}
 
 <!-- RESEARCH -->
 <section class="view" id="v-research">
-  <div class="band"><div class="wrap"><h1>Research</h1><p>Making wide-bandgap power electronics survive the radiation of space.</p></div></div>
+  <div class="band"><div class="wrap"><h1>Research</h1><p>Semiconductor materials, device physics and radiation effects, and how they come together to make electronics that last in space.</p></div></div>
   <div class="sec"><div class="wrap">
     <div class="grid2 rgrid">
       <div>
@@ -348,13 +351,16 @@ footer a{color:#cfe0e5}
     <ul class="tags" style="margin-bottom:44px">
       <li>Single-event burnout &amp; leakage</li><li>Total ionizing dose</li><li>Device physics</li><li>Defects &amp; reliability</li><li>Thin films (PLD, ALD, CVD)</li><li>Heterostructures &amp; interfaces</li><li>TCAD &amp; device modeling</li><li>AI for reliability</li>
     </ul>
-    <h2>Three materials</h2>
+    <h2>Materials I work with</h2>
+    <p style="max-width:46em;margin-top:-4px">My Ph.D. work centers on wide- and ultrawide-bandgap semiconductors, built on a foundation in oxide thin films and heterostructures.</p>
     <div class="els">
       <div class="el"><div class="eg">Silicon carbide (4H)<b>~3.3 eV</b></div><div class="sym">SiC</div><p>Burnout and leakage in diodes and MOSFETs rated 1.2 kV to 10 kV, and physical models that predict their thresholds.</p></div>
       <div class="el"><div class="eg">Gallium nitride<b>~3.4 eV</b></div><div class="sym">GaN</div><p>Vertical PiN diodes and AlGaN/GaN transistors: how ion LET, epitaxial thickness and edge termination set failure.</p></div>
       <div class="el"><div class="eg">Beta gallium oxide<b>~4.8 eV</b></div><div class="sym">β-Ga₂O₃</div><p>Schottky barrier diodes with Pt/PtOx contacts and high-k field plates that raise the burnout threshold.</p></div>
+      <div class="el"><div class="eg">Oxide thin films<b>Heterostructures</b></div><div class="sym sm">TiO₂ · CuO · ZnO</div><p>Pulsed-laser and solution-grown oxide films, TiO₂/CuO heterojunction solar cells and doped ZnO and iron oxide nanoparticles.</p></div>
     </div>
-    <h2>Funded projects</h2>
+    <h2>Sponsored research I contributed to</h2>
+    <p style="max-width:46em;margin-top:-4px">As a graduate researcher at Vanderbilt's Institute for Space and Defense Electronics (2022–2026), I worked on these sponsored programs.</p>
     <div class="proj">
       <article><span class="f">Air Force Center of Excellence</span><h3>Raising burnout tolerance in power devices</h3><p>Irradiation studies of β-Ga₂O₃ Schottky diodes, SiC diodes and SiC MOSFETs with heavy ions, Cf-252 and Am-241, locating damage to guide mitigation.</p></article>
       <article><span class="f">NASA LuSTR</span><h3>Radiation-hard SiC for the lunar surface</h3><p>Ion-strike simulation of stopping range and energy deposition, and experiments on high-voltage SiC devices, including at lunar-night temperatures.</p></article>
