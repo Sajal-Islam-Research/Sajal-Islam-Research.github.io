@@ -115,17 +115,16 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .proj article{border:1px solid var(--rule);border-radius:14px;padding:22px;background:var(--bg)}
 .proj .f{display:inline-block;font-size:13px;font-weight:600;color:var(--acc);background:color-mix(in srgb,var(--acc) 10%,transparent);padding:3px 10px;border-radius:999px;margin-bottom:12px}
 .proj p{color:var(--mute);font-size:15px;margin:0}
-.proj.spon{grid-template-columns:repeat(4,minmax(0,1fr))}
-@media(max-width:1100px) and (min-width:901px){.proj.spon{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.aff{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:-8px 0 40px}
-.affc{display:block;text-decoration:none;color:var(--ink);border:1px solid var(--rule);border-radius:16px;padding:22px 24px;background:var(--card);transition:border-color .2s,transform .2s}
-.affc:hover{border-color:var(--acc);transform:translateY(-2px)}
-.affc .ar{font-size:13px;font-weight:600;color:var(--hot);letter-spacing:.02em}
-.affc b{display:block;font-family:Fraunces,Georgia,serif;font-size:26px;line-height:1.2;margin:6px 0 2px}
-.affc .an{display:block;font-size:15px;color:var(--mute)}
-.affc p{font-size:15px;margin:10px 0 12px;color:var(--ink)}
-.affc .ago{font-size:14px;font-weight:600;color:var(--acc)}
-@media(max-width:900px){.aff{grid-template-columns:minmax(0,1fr)}}
+.proj.spon{grid-template-columns:repeat(2,minmax(0,1fr))}
+.proj.spon article,.proj.ms article{background:var(--card);border-top:3px solid var(--acc)}
+.aff{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:0 0 40px}
+.aff a{display:flex;align-items:baseline;gap:10px;text-decoration:none;color:var(--ink);border:1px solid var(--rule);border-radius:999px;padding:10px 18px;background:var(--card);transition:border-color .2s}
+.aff a:hover{border-color:var(--acc)}
+.aff span{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--hot)}
+.aff b{font-size:16px}
+.aff i{font-style:normal;font-size:14px;color:var(--mute)}
+.aff a::after{content:"↗";color:var(--acc);font-weight:700}
+@media(max-width:600px){.aff i{display:none}}
 .vision{position:relative;margin:8px 0 48px;padding:clamp(28px,4vw,48px);border-radius:24px;color:#fff;overflow:hidden;background:radial-gradient(circle at 85% 10%,rgba(255,79,128,.28),transparent 45%),radial-gradient(circle at 10% 90%,rgba(127,214,230,.2),transparent 45%),linear-gradient(150deg,#10272e,#0a1a1f)}
 .vision::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(127,214,230,.16) 1.2px,transparent 1.4px);background-size:26px 26px;pointer-events:none}
 .vision>*{position:relative}
@@ -138,6 +137,27 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .vgrid svg{width:44px;height:44px;fill:none;stroke:#7fd6e6;stroke-width:2;stroke-linecap:round;margin:14px 0 6px;display:block}
 .vgrid h3{color:#fff;font-size:21px;margin:6px 0 8px}
 .vgrid p{color:#cfe0e5;font-size:15px;margin:0}
+.vtop{display:flex;justify-content:space-between;align-items:center}
+.vgrid .vk{font:700 13px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:5px 12px;border-radius:999px;color:#0a1a1f;background:var(--vc)}
+.vgrid article:nth-child(1){--vc:#7fd6e6}.vgrid article:nth-child(2){--vc:#ff8fb0}.vgrid article:nth-child(3){--vc:#f2c46b}
+.vgrid article{border-top:3px solid var(--vc) !important;transition:transform .3s,box-shadow .3s}
+.vgrid article:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(0,0,0,.35)}
+.vgrid svg{stroke:var(--vc) !important}
+.vision .vlead b{color:#fff}
+.vgrid .vn{font-size:30px !important;color:rgba(255,255,255,.3) !important}
+@media (prefers-reduced-motion:no-preference){
+.vision.anim .vgrid article{opacity:0;transform:translateY(24px)}
+.vision.anim.in .vgrid article{opacity:1;transform:none;transition:opacity .7s ease,transform .7s ease,box-shadow .3s}
+.vision.anim.in .vgrid article:nth-child(2){transition-delay:.15s,.15s,0s}.vision.anim.in .vgrid article:nth-child(3){transition-delay:.3s,.3s,0s}
+.vision.anim.in .vgrid article:hover{transform:translateY(-4px)}
+.vconv path{animation:vflow 1.4s linear infinite}
+@keyframes vflow{to{stroke-dashoffset:-24}}
+.vgoal{animation:vglow 2.8s ease-in-out infinite}
+@keyframes vglow{50%{box-shadow:0 10px 44px rgba(255,79,128,.75)}}
+.vgrid svg{animation:vfloat 4s ease-in-out infinite}
+.vgrid article:nth-child(2) svg{animation-delay:-1.3s}.vgrid article:nth-child(3) svg{animation-delay:-2.6s}
+@keyframes vfloat{50%{transform:translateY(-4px)}}
+}
 .vconv{display:block;width:100%;height:56px;margin-top:6px}
 .vconv path{fill:none;stroke:rgba(255,79,128,.7);stroke-width:2;vector-effect:non-scaling-stroke;stroke-dasharray:6 6}
 .vgoal{margin:0 auto;width:fit-content;max-width:100%;text-align:center;font-weight:700;font-size:17px;padding:12px 22px;border-radius:999px;background:linear-gradient(90deg,#d02e5f,#ff4f80);box-shadow:0 10px 30px rgba(255,79,128,.35)}
@@ -153,6 +173,9 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .beyond div{border-radius:14px;padding:20px;background:linear-gradient(150deg,var(--deep2),var(--deep));color:#e6edf0}
 .beyond b{font-family:Fraunces,Georgia,serif;font-size:20px;display:block;margin-bottom:6px;color:#fff}
 .beyond span{font-size:15px;color:#b9cfd5}
+.rintro{text-align:center;margin-bottom:28px}
+.rlead{font-size:clamp(18px,1.8vw,21px);line-height:1.55;max-width:40em;margin:0 auto 8px}
+.venn.rvenn{display:block;width:min(100%,600px);margin:8px auto 0}
 .rgrid{margin-bottom:40px;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center}
 .venn{margin:0;--v1:light-dark(rgba(31,138,158,.20),rgba(127,214,230,.16));--v1s:light-dark(#1f8a9e,#7fd6e6);--v2:light-dark(rgba(75,91,214,.18),rgba(140,153,255,.16));--v2s:light-dark(#4b5bd6,#8c99ff);--v3:light-dark(rgba(255,79,128,.18),rgba(255,111,150,.16));--v3s:light-dark(#d02e5f,#ff6f96)}
 .venn svg{width:100%;height:auto;display:block;overflow:visible}
@@ -294,7 +317,6 @@ footer a{color:#cfe0e5}
       <div class="cta">
         <a class="btn main" href="#research">Explore my research</a>
         <a class="btn" href="#publications">Publications</a>
-        <a class="btn" href="Sajal_Islam_CV.pdf">Download CV (PDF)</a>
         <a class="btn" href="mailto:sajislam@iu.edu">sajislam@iu.edu</a>
       </div>
       </div>
@@ -340,12 +362,9 @@ footer a{color:#cfe0e5}
 <section class="view" id="v-research">
   <div class="band"><div class="wrap"><h1>Research</h1><p>Semiconductor materials and devices in radiation environments: fabrication, advanced characterization, simulation, irradiation testing and AI-driven failure prediction.</p></div></div>
   <div class="sec"><div class="wrap">
-    <div class="grid2 rgrid">
-      <div>
-        <p style="font-size:19px">Power electronics for satellites, lunar systems and deep-space missions need devices that block thousands of volts efficiently. Wide-bandgap semiconductors do that far better than silicon, but a single heavy ion can make them leak or burn out at a fraction of their rated voltage.</p>
-        <p>My research aims to improve the radiation hardness of these devices. I combine ion-strike simulation, electrical and materials characterization and controlled irradiation experiments to find where and why devices fail, and use that to propose radiation-robust designs. I did my Ph.D. with Prof. Ronald D. Schrimpf at Vanderbilt's <a href="https://www.vanderbilt.edu/isde/">Institute for Space and Defense Electronics (ISDE)</a>, and continue this work at <a href="https://create.iu.edu/team/index.html">IU CREATE</a>.</p>
-      </div>
-      <figure class="venn" aria-label="Atom diagram: my research interest is the nucleus, with materials science, device physics and radiation effects as orbits around it">
+    <div class="rintro">
+      <p class="rlead">A single heavy ion can make a high-voltage power device leak or burn out at a fraction of its rated voltage. I find out where and why devices fail, through fabrication, characterization, simulation and irradiation testing, and use that to design devices that survive.</p>
+      <figure class="venn rvenn" aria-label="Atom diagram: my research interest is the nucleus, with materials science, device physics and radiation effects as orbits around it">
         <svg viewBox="0 0 600 600" role="img" id="atom">
           <defs>
             <radialGradient id="gN" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#ff8fb0"/><stop offset="1" stop-color="#d02e5f"/></radialGradient>
@@ -378,17 +397,17 @@ footer a{color:#cfe0e5}
       </figure>
     </div>
     <div class="aff">
-      <a class="affc" href="https://create.iu.edu/"><span class="ar">Now · Postdoctoral Fellow · 2026–present</span><b>IU CREATE</b><span class="an">Center for Reliable &amp; Trusted Electronics, Indiana University</span><p>Research on secure, trusted and reliable microelectronics, including radiation effects, for space and defense applications.</p><span class="ago">Visit IU CREATE ↗</span></a>
-      <a class="affc" href="https://www.vanderbilt.edu/isde/"><span class="ar">Ph.D. · Graduate Researcher · 2022–2026</span><b>Vanderbilt ISDE</b><span class="an">Institute for Space and Defense Electronics, Vanderbilt University</span><p>Research, education and test services to characterize and mitigate radiation effects in electronic devices, circuits and systems.</p><span class="ago">Visit ISDE ↗</span></a>
+      <a href="https://create.iu.edu/"><span>Now</span><b>IU CREATE</b><i>Center for Reliable &amp; Trusted Electronics, Indiana University</i></a>
+      <a href="https://www.vanderbilt.edu/isde/"><span>Ph.D.</span><b>Vanderbilt ISDE</b><i>Institute for Space and Defense Electronics</i></a>
     </div>
-    <section class="vision" aria-labelledby="vh">
+    <section class="vision anim" aria-labelledby="vh">
       <span class="eyebrow">Vision</span>
       <h2 id="vh">Where my research is going</h2>
-      <p class="vlead">My goal is to build a research group that makes wide- and ultrawide-bandgap electronics reliable enough to fly, by connecting materials, devices and prediction.</p>
+      <p class="vlead">My goal is to build a research group that makes wide- and ultrawide-bandgap electronics reliable enough to fly, by bringing together <b>devices</b>, <b>AI</b> and <b>materials</b>.</p>
       <div class="vgrid">
-        <article><div class="vn">01</div><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="30" width="32" height="8" rx="2"/><rect x="12" y="20" width="24" height="8" rx="2"/><rect x="16" y="10" width="16" height="8" rx="2"/><path d="M24 4v4M40 34h4M4 34h4"/></svg><h3>Radiation-hard power devices by design</h3><p>Turn what we know about single-event burnout and leakage into device structures (edge terminations, field plates, epitaxial design) that are hardened from the start, not tested and rejected after.</p></article>
-        <article><div class="vn">02</div><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="10" cy="12" r="4"/><circle cx="10" cy="36" r="4"/><circle cx="24" cy="24" r="4"/><circle cx="38" cy="12" r="4"/><circle cx="38" cy="36" r="4"/><path d="M14 13l7 8M14 35l7-8M27 21l7-7M27 27l7 7"/></svg><h3>Predicting failure with physics and AI</h3><p>Combine physics-based burnout and leakage models with existing experimental data to train AI models that predict device failure before a device ever sees a beam.</p></article>
-        <article><div class="vn">03</div><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="12" cy="12" r="3"/><circle cx="24" cy="12" r="3"/><circle cx="36" cy="12" r="3"/><circle cx="12" cy="24" r="3"/><circle cx="36" cy="24" r="3"/><circle cx="12" cy="36" r="3"/><circle cx="24" cy="36" r="3"/><circle cx="36" cy="36" r="3"/><path d="M4 44L30 20" stroke-dasharray="3 3"/><circle cx="24" cy="24" r="3" stroke-dasharray="2 2"/></svg><h3>Radiation-tolerant materials</h3><p>Study how radiation interacts within materials, from defect formation and displacement damage to interfaces, to identify and engineer materials that tolerate radiation.</p></article>
+        <article><div class="vtop"><span class="vk">Devices</span><span class="vn">01</span></div><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="30" width="32" height="8" rx="2"/><rect x="12" y="20" width="24" height="8" rx="2"/><rect x="16" y="10" width="16" height="8" rx="2"/><path d="M24 4v4M40 34h4M4 34h4"/></svg><h3>Radiation-hard power devices by design</h3><p>Turn what we know about single-event burnout and leakage into device structures (edge terminations, field plates, epitaxial design) that are hardened from the start, not tested and rejected after.</p></article>
+        <article><div class="vtop"><span class="vk">AI</span><span class="vn">02</span></div><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="10" cy="12" r="4"/><circle cx="10" cy="36" r="4"/><circle cx="24" cy="24" r="4"/><circle cx="38" cy="12" r="4"/><circle cx="38" cy="36" r="4"/><path d="M14 13l7 8M14 35l7-8M27 21l7-7M27 27l7 7"/></svg><h3>AI that predicts device failure</h3><p>Train AI models on existing irradiation and electrical data, guided by physics-based burnout and leakage models, to predict when and how a device will fail before it ever sees a beam.</p></article>
+        <article><div class="vtop"><span class="vk">Materials</span><span class="vn">03</span></div><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="12" cy="12" r="3"/><circle cx="24" cy="12" r="3"/><circle cx="36" cy="12" r="3"/><circle cx="12" cy="24" r="3"/><circle cx="36" cy="24" r="3"/><circle cx="12" cy="36" r="3"/><circle cx="24" cy="36" r="3"/><circle cx="36" cy="36" r="3"/><path d="M4 44L30 20" stroke-dasharray="3 3"/><circle cx="24" cy="24" r="3" stroke-dasharray="2 2"/></svg><h3>Materials that tolerate radiation</h3><p>Study how radiation interacts within materials, from defect formation and displacement damage to interfaces, to identify and engineer radiation-tolerant materials.</p></article>
       </div>
       <svg class="vconv" viewBox="0 0 1000 70" preserveAspectRatio="none" aria-hidden="true"><path d="M167 0 C167 40 500 30 500 70M500 0V70M833 0 C833 40 500 30 500 70"/></svg>
       <div class="vgoal">Electronics that survive radiation in space</div>
@@ -689,6 +708,12 @@ document.getElementById("stats").innerHTML = [
   ["2026", "IEEE NPSS Graduate Scholar"]
 ].map(s => `<div><b>${s[0]}</b><span>${s[1]}</span></div>`).join("");
 document.getElementById("nTalks").textContent = invited.length + orals.length + posters.length;
+
+/* vision reveal */
+(() => { const v = document.querySelector(".vision.anim"); if (!v) return;
+  if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) { v.classList.add("in"); return; }
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { v.classList.add("in"); io.disconnect(); } }), {threshold: .15});
+  io.observe(v); })();
 
 /* publications */
 let filt = "all", query = "";
