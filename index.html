@@ -106,12 +106,42 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .el:nth-child(2){background:linear-gradient(150deg,#2b3a78,#0f1530)}
 .el:nth-child(4){background:linear-gradient(150deg,#5a4512,#1d160a)}
 .el .sym.sm{font-size:25px;margin:16px 0 8px;white-space:nowrap}
+.el.more .sym{font-size:44px;margin:6px 0 4px}
+.el.more ul{margin:auto 0 0;padding:12px 0 0 18px;font-size:14.5px;line-height:1.5;opacity:.95}
+.el.more li{margin:2px 0}
 @media(max-width:1100px) and (min-width:901px){.els{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .el:nth-child(3){background:linear-gradient(150deg,#7a1f45,#22101c)}
 .proj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .proj article{border:1px solid var(--rule);border-radius:14px;padding:22px;background:var(--bg)}
 .proj .f{display:inline-block;font-size:13px;font-weight:600;color:var(--acc);background:color-mix(in srgb,var(--acc) 10%,transparent);padding:3px 10px;border-radius:999px;margin-bottom:12px}
 .proj p{color:var(--mute);font-size:15px;margin:0}
+.proj.spon{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:1100px) and (min-width:901px){.proj.spon{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.aff{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:-8px 0 40px}
+.affc{display:block;text-decoration:none;color:var(--ink);border:1px solid var(--rule);border-radius:16px;padding:22px 24px;background:var(--card);transition:border-color .2s,transform .2s}
+.affc:hover{border-color:var(--acc);transform:translateY(-2px)}
+.affc .ar{font-size:13px;font-weight:600;color:var(--hot);letter-spacing:.02em}
+.affc b{display:block;font-family:Fraunces,Georgia,serif;font-size:26px;line-height:1.2;margin:6px 0 2px}
+.affc .an{display:block;font-size:15px;color:var(--mute)}
+.affc p{font-size:15px;margin:10px 0 12px;color:var(--ink)}
+.affc .ago{font-size:14px;font-weight:600;color:var(--acc)}
+@media(max-width:900px){.aff{grid-template-columns:minmax(0,1fr)}}
+.vision{position:relative;margin:8px 0 48px;padding:clamp(28px,4vw,48px);border-radius:24px;color:#fff;overflow:hidden;background:radial-gradient(circle at 85% 10%,rgba(255,79,128,.28),transparent 45%),radial-gradient(circle at 10% 90%,rgba(127,214,230,.2),transparent 45%),linear-gradient(150deg,#10272e,#0a1a1f)}
+.vision::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(127,214,230,.16) 1.2px,transparent 1.4px);background-size:26px 26px;pointer-events:none}
+.vision>*{position:relative}
+.vision .eyebrow{display:inline-block;font:600 13px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#ffb3c8;border:1px solid rgba(255,179,200,.5);border-radius:999px;padding:3px 12px}
+.vision h2{color:#fff;font-size:clamp(30px,3.6vw,44px);margin:12px 0 10px}
+.vision .vlead{color:#cfe0e5;font-size:18px;max-width:44em;margin:0 0 28px}
+.vgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.vgrid article{background:rgba(255,255,255,.06);border:1px solid rgba(127,214,230,.25);border-radius:18px;padding:24px;backdrop-filter:blur(2px)}
+.vgrid .vn{font-family:Fraunces,Georgia,serif;font-size:40px;line-height:1;color:var(--ion)}
+.vgrid svg{width:44px;height:44px;fill:none;stroke:#7fd6e6;stroke-width:2;stroke-linecap:round;margin:14px 0 6px;display:block}
+.vgrid h3{color:#fff;font-size:21px;margin:6px 0 8px}
+.vgrid p{color:#cfe0e5;font-size:15px;margin:0}
+.vconv{display:block;width:100%;height:56px;margin-top:6px}
+.vconv path{fill:none;stroke:rgba(255,79,128,.7);stroke-width:2;vector-effect:non-scaling-stroke;stroke-dasharray:6 6}
+.vgoal{margin:0 auto;width:fit-content;max-width:100%;text-align:center;font-weight:700;font-size:17px;padding:12px 22px;border-radius:999px;background:linear-gradient(90deg,#d02e5f,#ff4f80);box-shadow:0 10px 30px rgba(255,79,128,.35)}
+@media(max-width:900px){.vgrid{grid-template-columns:minmax(0,1fr)}.vconv{display:none}.vgoal{margin-top:18px}}
 .proj.ms{grid-template-columns:repeat(2,minmax(0,1fr))}
 .proj.fut article{border-top:3px solid var(--ion)}
 .kit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
@@ -308,7 +338,7 @@ footer a{color:#cfe0e5}
 
 <!-- RESEARCH -->
 <section class="view" id="v-research">
-  <div class="band"><div class="wrap"><h1>Research</h1><p>Semiconductor materials, device physics and radiation effects, and how they come together to make electronics that last in space.</p></div></div>
+  <div class="band"><div class="wrap"><h1>Research</h1><p>Semiconductor materials and devices in radiation environments: fabrication, advanced characterization, simulation, irradiation testing and AI-driven failure prediction.</p></div></div>
   <div class="sec"><div class="wrap">
     <div class="grid2 rgrid">
       <div>
@@ -347,40 +377,48 @@ footer a{color:#cfe0e5}
         <figcaption>My research interest is the core that all three revolve around: <b>radiation-hard wide-bandgap power devices</b>.</figcaption>
       </figure>
     </div>
+    <div class="aff">
+      <a class="affc" href="https://create.iu.edu/"><span class="ar">Now · Postdoctoral Fellow · 2026–present</span><b>IU CREATE</b><span class="an">Center for Reliable &amp; Trusted Electronics, Indiana University</span><p>Research on secure, trusted and reliable microelectronics, including radiation effects, for space and defense applications.</p><span class="ago">Visit IU CREATE ↗</span></a>
+      <a class="affc" href="https://www.vanderbilt.edu/isde/"><span class="ar">Ph.D. · Graduate Researcher · 2022–2026</span><b>Vanderbilt ISDE</b><span class="an">Institute for Space and Defense Electronics, Vanderbilt University</span><p>Research, education and test services to characterize and mitigate radiation effects in electronic devices, circuits and systems.</p><span class="ago">Visit ISDE ↗</span></a>
+    </div>
+    <section class="vision" aria-labelledby="vh">
+      <span class="eyebrow">Vision</span>
+      <h2 id="vh">Where my research is going</h2>
+      <p class="vlead">My goal is to build a research group that makes wide- and ultrawide-bandgap electronics reliable enough to fly, by connecting materials, devices and prediction.</p>
+      <div class="vgrid">
+        <article><div class="vn">01</div><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="30" width="32" height="8" rx="2"/><rect x="12" y="20" width="24" height="8" rx="2"/><rect x="16" y="10" width="16" height="8" rx="2"/><path d="M24 4v4M40 34h4M4 34h4"/></svg><h3>Radiation-hard power devices by design</h3><p>Turn what we know about single-event burnout and leakage into device structures (edge terminations, field plates, epitaxial design) that are hardened from the start, not tested and rejected after.</p></article>
+        <article><div class="vn">02</div><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="10" cy="12" r="4"/><circle cx="10" cy="36" r="4"/><circle cx="24" cy="24" r="4"/><circle cx="38" cy="12" r="4"/><circle cx="38" cy="36" r="4"/><path d="M14 13l7 8M14 35l7-8M27 21l7-7M27 27l7 7"/></svg><h3>Predicting failure with physics and AI</h3><p>Combine physics-based burnout and leakage models with existing experimental data to train AI models that predict device failure before a device ever sees a beam.</p></article>
+        <article><div class="vn">03</div><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="12" cy="12" r="3"/><circle cx="24" cy="12" r="3"/><circle cx="36" cy="12" r="3"/><circle cx="12" cy="24" r="3"/><circle cx="36" cy="24" r="3"/><circle cx="12" cy="36" r="3"/><circle cx="24" cy="36" r="3"/><circle cx="36" cy="36" r="3"/><path d="M4 44L30 20" stroke-dasharray="3 3"/><circle cx="24" cy="24" r="3" stroke-dasharray="2 2"/></svg><h3>Radiation-tolerant materials</h3><p>Study how radiation interacts within materials, from defect formation and displacement damage to interfaces, to identify and engineer materials that tolerate radiation.</p></article>
+      </div>
+      <svg class="vconv" viewBox="0 0 1000 70" preserveAspectRatio="none" aria-hidden="true"><path d="M167 0 C167 40 500 30 500 70M500 0V70M833 0 C833 40 500 30 500 70"/></svg>
+      <div class="vgoal">Electronics that survive radiation in space</div>
+    </section>
     <h3>Interests</h3>
     <ul class="tags" style="margin-bottom:44px">
       <li>Single-event burnout &amp; leakage</li><li>Total ionizing dose</li><li>Device physics</li><li>Defects &amp; reliability</li><li>Thin films (PLD, ALD, CVD)</li><li>Heterostructures &amp; interfaces</li><li>TCAD &amp; device modeling</li><li>AI for reliability</li>
     </ul>
     <h2>Materials I work with</h2>
-    <p style="max-width:46em;margin-top:-4px">My Ph.D. work centers on wide- and ultrawide-bandgap semiconductors, built on a foundation in oxide thin films and heterostructures.</p>
+    <p style="max-width:46em;margin-top:-4px">My Ph.D. work centers on three wide- and ultrawide-bandgap semiconductors, and my work extends to heterostructures and oxide materials.</p>
     <div class="els">
       <div class="el"><div class="eg">Silicon carbide (4H)<b>~3.3 eV</b></div><div class="sym">SiC</div><p>Burnout and leakage in diodes and MOSFETs rated 1.2 kV to 10 kV, and physical models that predict their thresholds.</p></div>
       <div class="el"><div class="eg">Gallium nitride<b>~3.4 eV</b></div><div class="sym">GaN</div><p>Vertical PiN diodes and AlGaN/GaN transistors: how ion LET, epitaxial thickness and edge termination set failure.</p></div>
       <div class="el"><div class="eg">Beta gallium oxide<b>~4.8 eV</b></div><div class="sym">β-Ga₂O₃</div><p>Schottky barrier diodes with Pt/PtOx contacts and high-k field plates that raise the burnout threshold.</p></div>
-      <div class="el"><div class="eg">Oxide thin films<b>Heterostructures</b></div><div class="sym sm">TiO₂ · CuO · ZnO</div><p>Pulsed-laser and solution-grown oxide films, TiO₂/CuO heterojunction solar cells and doped ZnO and iron oxide nanoparticles.</p></div>
+      <div class="el more"><div class="eg">Beyond the big three</div><div class="sym sm">More</div><ul>
+        <li>AlGaN/GaN heterostructures (HEMTs, FinFETs)</li>
+        <li>Wide-bandgap oxides: ZnO, Al-doped ZnO, TiO₂</li>
+        <li>CuO/Cu₂O heterojunctions for solar cells</li>
+        <li>Ferroelectric BaTiO₃ and LiNbO₃ films</li>
+        <li>Iron oxide nanoparticles</li>
+      </ul></div>
     </div>
     <h2>Sponsored research I contributed to</h2>
     <p style="max-width:46em;margin-top:-4px">As a graduate researcher at Vanderbilt's Institute for Space and Defense Electronics (2022–2026), I worked on these sponsored programs.</p>
-    <div class="proj">
+    <div class="proj spon">
       <article><span class="f">Air Force Center of Excellence</span><h3>Raising burnout tolerance in power devices</h3><p>Irradiation studies of β-Ga₂O₃ Schottky diodes, SiC diodes and SiC MOSFETs with heavy ions, Cf-252 and Am-241, locating damage to guide mitigation.</p></article>
       <article><span class="f">NASA LuSTR</span><h3>Radiation-hard SiC for the lunar surface</h3><p>Ion-strike simulation of stopping range and energy deposition, and experiments on high-voltage SiC devices, including at lunar-night temperatures.</p></article>
       <article><span class="f">NASA SBIR</span><h3>GaN power devices under radiation</h3><p>Experiments and defect characterization on vertical GaN PiN diodes to improve their performance in radiation environments.</p></article>
+      <article><span class="f">NASA SiCBridge</span><h3>High-voltage SiC beyond 4.5 kV</h3><p>Heavy-ion testing of 6.5 kV and 10 kV SiC power MOSFETs that extended the critical-energy SEB and SELC models up to 10 kV.</p></article>
     </div>
-    <div class="ai">
-      <div>
-        <h2>Data for AI-driven reliability</h2>
-        <p>Through Vanderbilt's VALIANT initiative, I generate experimental and modeling datasets that train and validate AI models, which predict device performance, degradation and failure and guide device design.</p>
-      </div>
-      <div class="flow"><span>Irradiation tests</span><i>→</i><span>Failure datasets</span><i>→</i><span>AI models</span><i>→</i><span>Hardened designs</span></div>
-    </div>
-    <h2 style="margin-top:56px">Where my research is going</h2>
-    <p style="max-width:46em">My goal is to build a research group that makes wide- and ultrawide-bandgap power electronics reliable enough to fly. I plan to pursue three connected directions:</p>
-    <div class="proj fut">
-      <article><span class="f">Direction 1</span><h3>Radiation-hard by design</h3><p>Turn what we have learned about single-event burnout and leakage into device structures (edge terminations, field plates, epitaxial design) that are hardened from the start, not tested and rejected after.</p></article>
-      <article><span class="f">Direction 2</span><h3>Predictive physics-based models</h3><p>Extend energy-based SEB and SELC models from SiC to GaN, β-Ga₂O₃ and emerging ultrawide-bandgap materials, so engineers can predict safe operating voltages before a device ever sees a beam.</p></article>
-      <article><span class="f">Direction 3</span><h3>Data-driven reliability</h3><p>Combine irradiation, defect and electrical data into open datasets that train AI models to predict degradation and failure, and use them to guide materials and device choices.</p></article>
-    </div>
-
     <h2 style="margin-top:56px">Core Materials Science Research</h2>
     <p style="max-width:46em">At Missouri State University (2019–2021), with Prof. Kartik Ghosh, I worked on thin films and heterostructures for energy and magnetic applications. My main project was a low-cost FTO/TiO₂/CuO/Au heterojunction solar cell.</p>
     <div class="proj ms">
