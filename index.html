@@ -125,6 +125,16 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .aff i{font-style:normal;font-size:14px;color:var(--mute)}
 .aff a::after{content:"↗";color:var(--acc);font-weight:700}
 @media(max-width:600px){.aff i{display:none}}
+.facs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.fac{display:block;text-decoration:none;color:var(--ink);border:1px solid var(--rule);border-top:3px solid var(--acc);border-radius:14px;padding:16px 18px;background:var(--card);transition:border-color .2s,transform .2s}
+.fac:hover{border-color:var(--acc);transform:translateY(-2px)}
+.fac .ft{display:block;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--hot)}
+.fac b{display:block;font-family:Fraunces,Georgia,serif;font-size:20px;line-height:1.25;margin:4px 0 2px}
+.fac b::after{content:" ↗";font-family:Inter,sans-serif;font-size:14px;color:var(--acc)}
+.fac .fn{display:block;font-size:14.5px;color:var(--ink)}
+.fac .fl{display:block;font-size:13.5px;color:var(--mute);margin-top:4px}
+@media(max-width:1000px){.facs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.facs{grid-template-columns:minmax(0,1fr)}}
 .vision{position:relative;margin:8px 0 48px;padding:clamp(28px,4vw,48px);border-radius:24px;color:#fff;overflow:hidden;background:radial-gradient(circle at 85% 10%,rgba(255,79,128,.28),transparent 45%),radial-gradient(circle at 10% 90%,rgba(127,214,230,.2),transparent 45%),linear-gradient(150deg,#10272e,#0a1a1f)}
 .vision::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(127,214,230,.16) 1.2px,transparent 1.4px);background-size:26px 26px;pointer-events:none}
 .vision>*{position:relative}
@@ -396,18 +406,14 @@ footer a{color:#cfe0e5}
         <figcaption>My research interest is the core that all three revolve around: <b>radiation-hard wide-bandgap power devices</b>.</figcaption>
       </figure>
     </div>
-    <div class="aff">
-      <a href="https://create.iu.edu/"><span>Now</span><b>IU CREATE</b><i>Center for Reliable &amp; Trusted Electronics, Indiana University</i></a>
-      <a href="https://www.vanderbilt.edu/isde/"><span>Ph.D.</span><b>Vanderbilt ISDE</b><i>Institute for Space and Defense Electronics</i></a>
-    </div>
     <section class="vision anim" aria-labelledby="vh">
       <span class="eyebrow">Vision</span>
       <h2 id="vh">Where my research is going</h2>
       <p class="vlead">My goal is to build a research group that makes wide- and ultrawide-bandgap electronics reliable enough to fly, by bringing together <b>devices</b>, <b>AI</b> and <b>materials</b>.</p>
       <div class="vgrid">
-        <article><div class="vtop"><span class="vk">Devices</span><span class="vn">01</span></div><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="30" width="32" height="8" rx="2"/><rect x="12" y="20" width="24" height="8" rx="2"/><rect x="16" y="10" width="16" height="8" rx="2"/><path d="M24 4v4M40 34h4M4 34h4"/></svg><h3>Radiation-hard power devices by design</h3><p>Turn what we know about single-event burnout and leakage into device structures (edge terminations, field plates, epitaxial design) that are hardened from the start, not tested and rejected after.</p></article>
-        <article><div class="vtop"><span class="vk">AI</span><span class="vn">02</span></div><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="10" cy="12" r="4"/><circle cx="10" cy="36" r="4"/><circle cx="24" cy="24" r="4"/><circle cx="38" cy="12" r="4"/><circle cx="38" cy="36" r="4"/><path d="M14 13l7 8M14 35l7-8M27 21l7-7M27 27l7 7"/></svg><h3>AI that predicts device failure</h3><p>Train AI models on existing irradiation and electrical data, guided by physics-based burnout and leakage models, to predict when and how a device will fail before it ever sees a beam.</p></article>
-        <article><div class="vtop"><span class="vk">Materials</span><span class="vn">03</span></div><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="12" cy="12" r="3"/><circle cx="24" cy="12" r="3"/><circle cx="36" cy="12" r="3"/><circle cx="12" cy="24" r="3"/><circle cx="36" cy="24" r="3"/><circle cx="12" cy="36" r="3"/><circle cx="24" cy="36" r="3"/><circle cx="36" cy="36" r="3"/><path d="M4 44L30 20" stroke-dasharray="3 3"/><circle cx="24" cy="24" r="3" stroke-dasharray="2 2"/></svg><h3>Materials that tolerate radiation</h3><p>Study how radiation interacts within materials, from defect formation and displacement damage to interfaces, to identify and engineer radiation-tolerant materials.</p></article>
+        <article><div class="vtop"><span class="vk">Devices</span><span class="vn">01</span></div><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="30" width="32" height="8" rx="2"/><rect x="12" y="20" width="24" height="8" rx="2"/><rect x="16" y="10" width="16" height="8" rx="2"/><path d="M24 4v4M40 34h4M4 34h4"/></svg><h3>Device design that is radiation-hard from the start</h3><p>Turn what we know about single-event burnout and leakage into power device structures (edge terminations, field plates, epitaxial design) for space and defense systems, hardened by design rather than tested and rejected after.</p></article>
+        <article><div class="vtop"><span class="vk">AI</span><span class="vn">02</span></div><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="10" cy="12" r="4"/><circle cx="10" cy="36" r="4"/><circle cx="24" cy="24" r="4"/><circle cx="38" cy="12" r="4"/><circle cx="38" cy="36" r="4"/><path d="M14 13l7 8M14 35l7-8M27 21l7-7M27 27l7 7"/></svg><h3>Artificial Intelligence (AI) to predict failure</h3><p>Train AI models on existing irradiation and electrical data, guided by physics-based burnout and leakage models, to predict when and how a device will fail before it ever sees a beam.</p></article>
+        <article><div class="vtop"><span class="vk">Materials</span><span class="vn">03</span></div><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="12" cy="12" r="3"/><circle cx="24" cy="12" r="3"/><circle cx="36" cy="12" r="3"/><circle cx="12" cy="24" r="3"/><circle cx="36" cy="24" r="3"/><circle cx="12" cy="36" r="3"/><circle cx="24" cy="36" r="3"/><circle cx="36" cy="36" r="3"/><path d="M4 44L30 20" stroke-dasharray="3 3"/><circle cx="24" cy="24" r="3" stroke-dasharray="2 2"/></svg><h3>Materials for next-generation space and defense electronics</h3><p>Study how radiation interacts within materials, from defect formation and displacement damage to interfaces, to find and engineer radiation-tolerant materials.</p></article>
       </div>
       <svg class="vconv" viewBox="0 0 1000 70" preserveAspectRatio="none" aria-hidden="true"><path d="M167 0 C167 40 500 30 500 70M500 0V70M833 0 C833 40 500 30 500 70"/></svg>
       <div class="vgoal">Electronics that survive radiation in space</div>
@@ -447,9 +453,20 @@ footer a{color:#cfe0e5}
       <article><span class="f">Computation</span><h3>DFT and molecular dynamics</h3><p>Structural, electronic and magnetic properties with Quantum ESPRESSO; bulk modulus, thermal expansion and diffusion with LAMMPS; run on Google Cloud and nanoHUB.</p></article>
     </div>
 
+    <h2 style="margin-top:56px">Facilities &amp; centers</h2>
+    <p style="max-width:46em;margin-top:-4px">Where I have done my research and irradiation testing.</p>
+    <div class="facs">
+      <a class="fac" href="https://create.iu.edu/"><span class="ft">Research center</span><b>IU CREATE</b><span class="fn">Center for Reliable &amp; Trusted Electronics, Indiana University</span><span class="fl">Bloomington, IN · postdoctoral research, 2026–present</span></a>
+      <a class="fac" href="https://www.vanderbilt.edu/isde/"><span class="ft">Research center</span><b>Vanderbilt ISDE</b><span class="fn">Institute for Space and Defense Electronics, Vanderbilt University</span><span class="fl">Nashville, TN · Ph.D. research, 2022–2026</span></a>
+      <a class="fac" href="https://www.vanderbilt.edu/vinse/"><span class="ft">Nanofabrication &amp; characterization</span><b>VINSE</b><span class="fn">Vanderbilt Institute of Nanoscale Science and Engineering</span><span class="fl">Nashville, TN · cleanroom and materials characterization</span></a>
+      <a class="fac" href="https://cyclotron.tamu.edu/"><span class="ft">Heavy-ion beam</span><b>TAMU Cyclotron Institute</b><span class="fn">Texas A&amp;M University</span><span class="fl">College Station, TX · heavy-ion single-event testing</span></a>
+      <a class="fac" href="https://www.bnl.gov/nsrl/"><span class="ft">Heavy-ion beam</span><b>NSRL</b><span class="fn">NASA Space Radiation Laboratory, Brookhaven National Laboratory</span><span class="fl">Upton, NY · heavy-ion irradiation</span></a>
+      <a class="fac" href="https://frib.msu.edu/"><span class="ft">Heavy-ion beam</span><b>FRIB</b><span class="fn">Facility for Rare Isotope Beams, Michigan State University</span><span class="fl">East Lansing, MI · heavy-ion irradiation</span></a>
+    </div>
+
     <h2 style="margin-top:56px">Instruments &amp; techniques</h2>
     <div class="kit">
-      <div><h3>Radiation sources</h3><ul class="plain"><li>Heavy ions and protons, Vanderbilt Pelletron accelerator</li><li>Heavy ions, Texas A&amp;M Cyclotron Institute</li><li>X-rays, Aracor 4100 irradiator</li><li>Cf-252 and Am-241 sources</li><li>Single- and two-photon absorption laser testing (SPA, TPA)</li></ul></div>
+      <div><h3>Radiation sources</h3><ul class="plain"><li>Heavy ions and protons, Vanderbilt Pelletron accelerator</li><li>Heavy ions, Texas A&amp;M Cyclotron Institute</li><li>Heavy ions, NASA Space Radiation Laboratory (Brookhaven) and FRIB (Michigan State)</li><li>X-rays, Aracor 4100 irradiator</li><li>Cf-252 and Am-241 sources</li><li>Single- and two-photon absorption laser testing (SPA, TPA)</li></ul></div>
       <div><h3>Radiation &amp; reliability testing</h3><ul class="plain"><li>Single-event burnout (SEB), leakage current (SELC) and gate rupture (SEGR)</li><li>Total ionizing dose (TID)</li><li>Stress-induced leakage current (SILC) and bias stress</li><li>Bias temperature instability (NBTI/PBTI)</li></ul></div>
       <div><h3>Electrical characterization</h3><ul class="plain"><li>IV, CV, pulsed IV and high-power testing</li><li>Transfer and output curves; gate and drain leakage</li><li>Breakdown voltage, threshold voltage, R<sub>DS(on)</sub> and safe operating area</li><li>IV vs. temperature in a cryostat; Hall effect and magneto-transport</li><li>Keysight/Agilent B1505A, Keithley 4200A-SCS and 2410; manual probe station</li></ul></div>
       <div><h3>Materials characterization</h3><ul class="plain"><li>XRD (Bruker D8) with rocking curves and Rietveld refinement in TOPAS</li><li>Raman and photoluminescence (Horiba LabRAM HR800)</li><li>SEM-EDS (FEI Quanta 200F) and AFM</li><li>SQUID magnetometry (Quantum Design MPMS)</li><li>UV-Vis spectroscopy</li></ul></div>
