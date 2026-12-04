@@ -161,6 +161,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .pill{font-size:13px;font-weight:600;padding:2px 10px;border-radius:999px;white-space:nowrap}
 .pill.new{background:var(--ion);color:#fff}
 .pill.rv{background:color-mix(in srgb,var(--acc) 12%,transparent);color:var(--acc)}
+.pill.th{background:color-mix(in srgb,var(--acc) 14%,transparent);color:var(--acc)}
 .pill.cf{background:color-mix(in srgb,var(--hot) 12%,transparent);color:var(--hot)}
 .doi{font-weight:600;text-decoration:none}
 .empty{color:var(--mute);padding:20px 0}
@@ -404,14 +405,10 @@ footer a{color:#cfe0e5}
       <button class="chip" type="button" id="c-all" data-f="all" aria-pressed="true">All</button>
       <button class="chip" type="button" id="c-j" data-f="j" aria-pressed="false">Journal</button>
       <button class="chip" type="button" id="c-c" data-f="c" aria-pressed="false">Conference</button>
+      <button class="chip" type="button" id="c-t" data-f="t" aria-pressed="false">Theses</button>
       <input id="q" type="search" placeholder="Search titles or co-authors" aria-label="Search publications">
     </div>
     <div id="pubs"></div>
-    <h2 style="margin-top:48px">Theses</h2>
-    <article class="paper"><span class="t">Enhancing Reliability in Ga₂O₃, GaN, and SiC Wide-Bandgap Semiconductor Devices Through Structural Design Improvement and Radiation Effects Analysis</span><span class="a"><b>Sajal Islam</b> · Advisor: Prof. Ronald D. Schrimpf</span>
-      <div class="m"><span class="v">Ph.D. dissertation, Interdisciplinary Materials Science, Vanderbilt University, 2026</span><a class="doi" href="https://ir.vanderbilt.edu/items/84c054e5-0713-4653-96fc-fd899d07311f">Read ↗</a></div></article>
-    <article class="paper"><span class="t">Simulation and Fabrication of All Oxide-Based ITO/TiO₂/CuO/Au Heterostructure for Solar Cell Applications</span><span class="a"><b>Sajal Islam</b> · Advisor: Prof. Kartik Ghosh</span>
-      <div class="m"><span class="v">M.S. thesis, Materials Science, Missouri State University, 2021</span><a class="doi" href="https://bearworks.missouristate.edu/theses/3687/">Read ↗</a></div></article>
   </div></div>
 </section>
 
@@ -585,6 +582,7 @@ const pubs = [
   {y:2026,t:"Ideal Specific On-Resistance Versus Single-Event Burnout and Leakage Voltage Thresholds in Vertical SiC Power Devices",a:"S. L. Kosier, A. Sengupta, S. Islam, D. R. Ball, J. M. Hutson, A. L. Sternberg, et al.",v:"IEEE Trans. Device Mater. Reliab., vol. 26, pp. 648–651, Jun. 2026",d:"10.1109/TDMR.2026.3689763",k:"j"},
   {y:2026,t:"Unifying Model for Estimating SELC/SEB in SiC Power Devices Using a Nonlinear Ion Track Resistance",a:"D. R. Ball, S. L. Kosier, K. F. Galloway, A. F. Witulski, A. L. Sternberg, A. Sengupta, S. Islam, et al.",v:"IEEE Trans. Nucl. Sci., vol. 73, pp. 1225–1234, Apr. 2026",d:"10.1109/TNS.2026.3666825",k:"j"},
   {y:2026,t:"Physical Models for Epitaxial Doping Dependence of SELC in SiC Power Devices",a:"A. Sengupta, S. L. Kosier, D. R. Ball, S. Islam, A. L. Sternberg, J. M. Hutson, et al.",v:"IEEE Trans. Nucl. Sci., vol. 73, pp. 1189–1195, Apr. 2026",d:"10.1109/TNS.2025.3630040",k:"j"},
+  {y:2026,t:"Enhancing Reliability in Ga₂O₃, GaN, and SiC Wide-Bandgap Semiconductor Devices Through Structural Design Improvement and Radiation Effects Analysis",a:"S. Islam · Advisor: Prof. Ronald D. Schrimpf",v:"Interdisciplinary Materials Science, Vanderbilt University, 2026",u:"https://ir.vanderbilt.edu/items/84c054e5-0713-4653-96fc-fd899d07311f",k:"t",th:"Ph.D. dissertation"},
   {y:2025,t:"Effects of Epitaxial Layer Thickness on Heavy Ion-Induced Single-Event Burnout in Vertical β-Ga₂O₃ Schottky Barrier Diodes",a:"S. Islam, A. S. Senarath, E. Farzana, D. R. Ball, A. Sengupta, A. L. Sternberg, et al.",v:"IEEE Trans. Nucl. Sci., vol. 72, pp. 2435–2442, Aug. 2025",d:"10.1109/TNS.2025.3576034",k:"j"},
   {y:2025,t:"Heavy Ion-Induced Single-Event Leakage Current and Burnout in Homojunction GaN p-i-n Diodes",a:"A. S. Senarath, S. Islam, J. R. McBride, O. Meilander, A. Sengupta, H. Pandey, et al.",v:"IEEE Trans. Nucl. Sci., vol. 72, pp. 2377–2385, Aug. 2025",d:"10.1109/TNS.2025.3556730",k:"j"},
   {y:2025,t:"Effects of Incident Angle on Single-Event Leakage Current Degradation in Heavy-Ion Irradiated 1800- and 4500-V SiC Power MOSFETs",a:"A. Sengupta, C. Martinella, D. R. Ball, K. Niskanen, A. S. Senarath, S. Islam, et al.",v:"IEEE Trans. Nucl. Sci., vol. 72, pp. 2386–2394, Aug. 2025",d:"10.1109/TNS.2025.3563110",k:"j"},
@@ -594,7 +592,8 @@ const pubs = [
   {y:2024,t:"LET and Voltage Dependence of Single-Event Burnout and Single-Event Leakage Current in High-Voltage SiC Power Devices",a:"A. Sengupta, D. R. Ball, A. L. Sternberg, S. Islam, A. S. Senarath, R. A. Reed, et al.",v:"IEEE Trans. Nucl. Sci., vol. 71, pp. 809–815, Apr. 2024",d:"10.1109/TNS.2024.3357129",k:"j"},
   {y:2024,t:"Single-Event Burnout in Homojunction GaN Vertical PiN Diodes with Hybrid Edge Termination Design",a:"A. S. Senarath, S. Islam, A. Sengupta, M. W. McCurdy, T. Anderson, A. Jacobs, et al.",v:"Appl. Phys. Lett., vol. 124, Art. 132101, Mar. 2024",d:"10.1063/5.0189744",k:"j"},
   {y:2023,t:"Single-Event Burnout by Cf-252 Irradiation in Vertical β-Ga₂O₃ Diodes with Pt and PtOx Schottky Contacts and High Permittivity Dielectric Field Plate",a:"S. Islam, A. S. Senarath, A. Sengupta, E. X. Zhang, D. R. Ball, D. M. Fleetwood, et al.",v:"Device Research Conference (DRC), Santa Barbara, CA, Jun. 2023",d:"10.1109/DRC58590.2023.10187004",k:"c"},
-  {y:2023,t:"Low-Energy Ion-Induced Single-Event Burnout in Gallium Oxide Schottky Diodes",a:"R. Cadena, D. R. Ball, E. X. Zhang, S. Islam, A. S. Senarath, M. W. McCurdy, et al.",v:"IEEE Trans. Nucl. Sci., vol. 70, no. 4, pp. 363–369, Apr. 2023",k:"j"}
+  {y:2023,t:"Low-Energy Ion-Induced Single-Event Burnout in Gallium Oxide Schottky Diodes",a:"R. Cadena, D. R. Ball, E. X. Zhang, S. Islam, A. S. Senarath, M. W. McCurdy, et al.",v:"IEEE Trans. Nucl. Sci., vol. 70, no. 4, pp. 363–369, Apr. 2023",k:"j"},
+  {y:2021,t:"Simulation and Fabrication of All Oxide-Based ITO/TiO₂/CuO/Au Heterostructure for Solar Cell Applications",a:"S. Islam · Advisor: Prof. Kartik Ghosh",v:"Materials Science, Missouri State University, 2021",u:"https://bearworks.missouristate.edu/theses/3687/",k:"t",th:"M.S. thesis"},
 ];
 const invited = [
   ["Sep 2026","Radiation Effects and Reliability of Wide-Bandgap Semiconductor Devices for Space Applications","PAMS Seminar, Missouri State University, Springfield, MO"],
@@ -638,7 +637,7 @@ const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;");
 const me = a => esc(a).replace(/S\. Islam/, "<b>S. Islam</b>");
 
 /* stats */
-const pubd = pubs.filter(p => p.k !== "p");
+const pubd = pubs.filter(p => p.k === "j" || p.k === "c");
 document.getElementById("stats").innerHTML = [
   [pubd.length, "peer-reviewed papers"],
   [invited.length + orals.length + posters.length, "talks and posters"],
@@ -657,7 +656,7 @@ const renderPubs = () => {
   const groups = [...new Set(list.map(p => p.y))];
   pubBox.innerHTML = groups.map(y => `<div class="yr"><h2>${y || "Preprints"}</h2><div>${list.filter(p => p.y === y).map(p => `
     <article class="paper"><span class="t">${esc(p.t)}</span><span class="a">${me(p.a)}</span>
-      <div class="m"><span class="v">${esc(p.v)}</span>${p.n ? '<span class="pill new">New</span>' : ''}${p.k === "c" ? '<span class="pill cf">Conference</span>' : ''}${p.k === "p" ? '<span class="pill cf">Preprint</span>' : ''}${p.d ? `<a class="doi" href="https://doi.org/${p.d}">DOI ↗</a>` : ''}${p.u ? `<a class="doi" href="${p.u}">Read ↗</a>` : ''}</div></article>`).join("")}</div></div>`).join("");
+      <div class="m"><span class="v">${esc(p.v)}</span>${p.n ? '<span class="pill new">New</span>' : ''}${p.k === "c" ? '<span class="pill cf">Conference</span>' : ''}${p.k === "p" ? '<span class="pill cf">Preprint</span>' : ''}${p.k === "t" ? `<span class="pill th">${p.th}</span>` : ''}${p.d ? `<a class="doi" href="https://doi.org/${p.d}">DOI ↗</a>` : ''}${p.u ? `<a class="doi" href="${p.u}">Read ↗</a>` : ''}</div></article>`).join("")}</div></div>`).join("");
 };
 document.querySelectorAll(".chip").forEach(b => b.addEventListener("click", () => {
   document.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x === b));
