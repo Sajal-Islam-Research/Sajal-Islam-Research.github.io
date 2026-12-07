@@ -106,7 +106,8 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .el:nth-child(2){background:linear-gradient(150deg,#2b3a78,#0f1530)}
 .el:nth-child(4){background:linear-gradient(150deg,#5a4512,#1d160a)}
 .el .sym.sm{font-size:25px;margin:16px 0 8px;white-space:nowrap}
-.el.more .sym{font-size:clamp(24px,2.3vw,32px);margin:6px 0 4px}
+.el.more{container-type:inline-size}
+.el.more .sym{font-size:min(52px,14.6cqw);line-height:1.05;margin:40px 0 4px;white-space:nowrap}
 .el.more ul{margin:auto 0 0;padding:12px 0 0 18px;font-size:14.5px;line-height:1.5;opacity:.95}
 .el.more li{margin:2px 0}
 @media(max-width:1100px) and (min-width:901px){.els{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -135,6 +136,8 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .fac .fl{display:block;font-size:13.5px;color:var(--mute);margin-top:4px}
 @media(max-width:1000px){.facs{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.facs{grid-template-columns:minmax(0,1fr)}}
+.hero .path{font-family:Fraunces,Georgia,serif;font-style:italic;font-size:clamp(17px,1.6vw,20px);color:#7fd6e6;margin:-6px 0 22px;max-width:40em}
+.path2{font-family:Fraunces,Georgia,serif;font-style:italic;font-size:18px;color:var(--acc);margin:-4px 0 14px}
 .vision{position:relative;margin:8px 0 48px;padding:clamp(28px,4vw,48px);border-radius:24px;color:#fff;overflow:hidden;background:radial-gradient(circle at 85% 10%,rgba(255,79,128,.28),transparent 45%),radial-gradient(circle at 10% 90%,rgba(127,214,230,.2),transparent 45%),linear-gradient(150deg,#10272e,#0a1a1f)}
 .vision::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(127,214,230,.16) 1.2px,transparent 1.4px);background-size:26px 26px;pointer-events:none}
 .vision>*{position:relative}
@@ -325,6 +328,7 @@ footer a{color:#cfe0e5}
       <div>
       <h1>Sajal Islam, Ph.D.<span>Radiation effects in wide-bandgap power devices</span></h1>
       <p class="lead">Postdoctoral Fellow at the Center for Reliable &amp; Trusted Electronics, Indiana University, and Faculty Advisor to IU's Bangladesh Student Association. I study how a single heavy ion can destroy a high-voltage SiC, GaN or β-Ga₂O₃ device, and how to design devices that survive in space.</p>
+      <p class="path">Electrical engineering → materials science → radiation effects.</p>
       <div class="cta">
         <a class="btn main" href="#research">Explore my research</a>
         <a class="btn" href="#publications">Publications</a>
@@ -560,6 +564,7 @@ footer a{color:#cfe0e5}
       <div>
         <figure class="grad"><img src="images/graduation.jpg" alt="Sajal Islam in Vanderbilt doctoral regalia holding his diploma" width="900" height="1199" loading="lazy"><figcaption>Ph.D. commencement, Vanderbilt University, 2026</figcaption></figure>
         <h2>Education</h2>
+        <p class="path2">Electrical engineering → materials science → radiation effects.</p>
         <ul class="tl">
           <li class="hot"><div class="d">2026</div><b>Ph.D., Interdisciplinary Materials Science</b><span>Vanderbilt University · Advisor: Prof. Ronald D. Schrimpf<br>Dissertation: <a href="https://ir.vanderbilt.edu/items/84c054e5-0713-4653-96fc-fd899d07311f"><i>Enhancing Reliability in Ga₂O₃, GaN, and SiC Wide-Bandgap Semiconductor Devices Through Structural Design Improvement and Radiation Effects Analysis</i></a></span></li>
           <li><div class="d">2021</div><b>M.S., Materials Science</b><span>Missouri State University · Advisor: Prof. Kartik Ghosh<br>Thesis: <a href="https://bearworks.missouristate.edu/theses/3687/"><i>Simulation and Fabrication of All Oxide-Based ITO/TiO₂/CuO/Au Heterostructure for Solar Cell Applications</i></a></span></li>
