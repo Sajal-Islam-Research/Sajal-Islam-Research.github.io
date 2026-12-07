@@ -137,8 +137,11 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 @media(max-width:1000px){.facs{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.facs{grid-template-columns:minmax(0,1fr)}}
 .hero .path{font-family:Fraunces,Georgia,serif;font-style:italic;font-size:clamp(17px,1.6vw,20px);color:#7fd6e6;margin:-6px 0 22px;max-width:40em}
-.path .arr,.path2 .arr{display:inline-block;width:1.1em;height:.55em;vertical-align:middle;margin:0 .3em;position:relative;top:-.05em}
-.path .arr path,.path2 .arr path{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.hero h1 .tagpath{font-size:clamp(14px,1.8vw,24px);white-space:nowrap;text-wrap:nowrap}
+.hero h1 .tagpath b{font-weight:inherit;white-space:nowrap}
+@media(max-width:640px){.hero h1 .tagpath{white-space:normal;text-wrap:wrap;font-size:17px;line-height:1.4}}
+.hero h1 .arr,.path .arr,.path2 .arr{display:inline-block;width:1.1em;height:.55em;vertical-align:middle;margin:0 .3em;position:relative;top:-.05em}
+.hero h1 .arr path,.path .arr path,.path2 .arr path{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .path2{font-family:Fraunces,Georgia,serif;font-style:italic;font-size:18px;color:var(--acc);margin:-4px 0 14px}
 .vision{position:relative;margin:8px 0 48px;padding:clamp(28px,4vw,48px);border-radius:24px;color:#fff;overflow:hidden;background:radial-gradient(circle at 85% 10%,rgba(255,79,128,.28),transparent 45%),radial-gradient(circle at 10% 90%,rgba(127,214,230,.2),transparent 45%),linear-gradient(150deg,#10272e,#0a1a1f)}
 .vision::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(127,214,230,.16) 1.2px,transparent 1.4px);background-size:26px 26px;pointer-events:none}
@@ -328,9 +331,8 @@ footer a{color:#cfe0e5}
     <canvas id="sky" aria-hidden="true"></canvas>
     <div class="wrap">
       <div>
-      <h1>Sajal Islam, Ph.D.<span>Radiation effects in semiconductor materials and devices</span></h1>
+      <h1>Sajal Islam, Ph.D.<span class="tagpath"><b>Electrical Engineering</b> <svg class="arr" viewBox="0 0 20 10" aria-hidden="true"><path d="M1 5h16M13 1l4 4-4 4"/></svg> <b>Materials Science</b> <svg class="arr" viewBox="0 0 20 10" aria-hidden="true"><path d="M1 5h16M13 1l4 4-4 4"/></svg> <b>Radiation Effects</b></span></h1>
       <p class="lead">I study how radiation damages semiconductor materials and devices, and bring together device design, materials research and AI to build electronics that survive in space and defense systems.</p>
-      <p class="path">Electrical Engineering <svg class="arr" viewBox="0 0 20 10" aria-hidden="true"><path d="M1 5h16M13 1l4 4-4 4"/></svg> Materials Science <svg class="arr" viewBox="0 0 20 10" aria-hidden="true"><path d="M1 5h16M13 1l4 4-4 4"/></svg> Radiation Effects</p>
       <div class="cta">
         <a class="btn main" href="#research">Explore my research</a>
         <a class="btn" href="#publications">Publications</a>
