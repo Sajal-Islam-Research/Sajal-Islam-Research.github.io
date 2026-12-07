@@ -305,6 +305,14 @@ details[open]{padding-bottom:12px}
 .award span{font-size:15px;color:var(--mute)}
 .award.top span{color:#e7cbd5}
 .award.top a{color:#fff}
+.award.top{display:flex;align-items:center;gap:26px;padding:28px 32px;position:relative;overflow:hidden;box-shadow:0 14px 40px rgba(122,31,69,.28);border:1px solid rgba(242,196,107,.45)}
+.award.top::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 92% 20%,rgba(242,196,107,.22),transparent 45%);pointer-events:none}
+.award.top .medal{flex:none;width:84px;height:84px;fill:none;stroke:#f2c46b;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 12px rgba(242,196,107,.45))}
+.award.top .tbody{position:relative}
+.award.top b{font-family:Fraunces,Georgia,serif;font-size:clamp(24px,2.6vw,32px);line-height:1.15;margin:6px 0 6px;color:#fff}
+.award.top .tpill{display:inline-block;font:700 11.5px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#0a1a1f;background:#f2c46b;border-radius:999px;padding:3px 10px;margin-right:8px;vertical-align:1px}
+@media(max-width:600px){.award.top{flex-direction:column;align-items:flex-start;gap:14px;padding:22px}.award.top .medal{width:60px;height:60px}}
+
 .cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,48px)}
 .plain{padding-left:1.1em;margin:0}
 .plain li{margin-bottom:10px}
@@ -612,18 +620,18 @@ footer a{color:#cfe0e5}
   <div class="sec"><div class="wrap">
     <h2>Honors &amp; awards</h2>
     <div class="cards">
-      <div class="award top"><div class="y">2026</div><b>IEEE NPSS Graduate Scholarship Award</b><span>IEEE Nuclear and Plasma Sciences Society, given to a small number of graduate researchers worldwide · <a href="https://www.vanderbilt.edu/vinse/2026/04/02/ims-2026-ph-d-graduate-sajal-islam-wins-ieee-npss-graduate-scholarship-award/">news</a> · <a href="https://ieee-npss.org/awards/2026-award-winners/">IEEE NPSS winners list</a></span></div>
+      <div class="award top"><svg class="medal" viewBox="0 0 64 64" aria-hidden="true"><path d="M22 4l10 18 10-18" /><path d="M16 4h12l4 8 4-8h12"/><circle cx="32" cy="40" r="18"/><circle cx="32" cy="40" r="12"/><path d="M32 32l2.4 5 5.4.8-3.9 3.8.9 5.4-4.8-2.6-4.8 2.6.9-5.4-3.9-3.8 5.4-.8z"/></svg><div class="tbody"><div class="y"><span class="tpill">Top honor</span> 2026</div><b>IEEE NPSS Graduate Scholarship Award</b><span>IEEE Nuclear and Plasma Sciences Society, given to a small number of graduate researchers worldwide · <a href="https://www.vanderbilt.edu/vinse/2026/04/02/ims-2026-ph-d-graduate-sajal-islam-wins-ieee-npss-graduate-scholarship-award/">news</a> · <a href="https://ieee-npss.org/awards/2026-award-winners/">IEEE NPSS winners list</a></span></div></div>
       <div class="award"><img class="ph" src="images/award-anchor-2024.jpg?v=2" alt="Sajal Islam on stage holding his Anchor Award certificate, with his name and Research Excellence on the screen behind him" width="1290" height="1028" loading="lazy"><div class="y">2024</div><b>Anchor Award for Research Excellence</b><span>Graduate Student Council, Vanderbilt · <a href="https://www.vanderbilt.edu/vinse/2024/04/29/ims-phd-candidate-sajal-islam-wins-anchor-award-for-research-excellence/">VINSE feature</a> · <a href="https://news.vanderbilt.edu/2024/06/17/graduate-student-council-announces-2024-anchor-award-winners/">Vanderbilt News announcement</a></span><span class="cr">Photo: Vanderbilt University</span></div>
       <div class="award"><img class="ph" src="images/award-nanoday-2023.jpg" alt="Sajal Islam receiving the Fan Favorite Poster Award certificate on stage at VINSE NanoDay" width="650" height="469" loading="lazy"><div class="y">2023</div><b>Fan Favorite Poster Award</b><span>VINSE NanoDay, Vanderbilt · <a href="https://my.vanderbilt.edu/vinsenews/2023/12/2023-nanoday-poster-award-winners/">news</a></span><span class="cr">Photo: Vanderbilt University</span></div>
       <div class="award"><img class="ph" style="object-position:28% 40%" src="images/award-msu-2021.jpg" alt="Sajal Islam holding a 2021 Missouri State teaching award, fist-bumping Dr. Robert Mayanovic" width="1200" height="675" loading="lazy"><div class="y">2021</div><b>Outstanding Teaching Assistant</b><span>Missouri State University, with Dr. Robert Mayanovic · <a href="https://blogs.missouristate.edu/physics/2021/05/18/making-an-impact-as-an-instructor/">story</a></span><span class="cr">Photo: Missouri State University</span></div>
-      <div class="award"><div class="ihead" style="background:linear-gradient(135deg,#10333b,#1f6f7d)"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="9" width="34" height="24" rx="3"/><path d="M13 17h22M13 23h14"/><circle cx="32" cy="34" r="6"/><path d="M29 39l-2 6 5-2 5 2-2-6"/></svg></div><div class="y">2025</div><b>Certificate of Recognition</b><span>Academic Affairs Chair, Vanderbilt</span></div>
-      <div class="award"><div class="ihead" style="background:linear-gradient(135deg,#3a1124,#a3264f)"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="7" width="36" height="24" rx="2"/><path d="M12 15h9M12 21h14M30 13l4 4-4 4"/><path d="M16 31l-4 10M32 31l4 10M24 31v6"/></svg></div><div class="y">2021</div><b>Certified Distance Educator</b><span>Missouri State University</span></div>
       <div class="award grants"><div class="ihead" style="background:linear-gradient(135deg,#3b2c0b,#a07a1f)"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 30l36-14-9 22-8-8-6 8v-10z"/><path d="M25 30l17-14"/></svg></div><div class="y">2023 – 2025</div><b class="gnum"><span>6</span>travel grants</b><ul>
         <li><strong>CERN</strong> · 2023</li>
         <li><strong>Vanderbilt Graduate Leadership Institute</strong> · 2023, 2024, 2025</li>
         <li><strong>Vanderbilt Graduate Student Council</strong> · 2023, 2024</li>
       </ul></div>
-    </div>
+      <div class="award"><div class="ihead" style="background:linear-gradient(135deg,#3a1124,#a3264f)"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="7" width="36" height="24" rx="2"/><path d="M12 15h9M12 21h14M30 13l4 4-4 4"/><path d="M16 31l-4 10M32 31l4 10M24 31v6"/></svg></div><div class="y">2021</div><b>Certified Distance Educator</b><span>Missouri State University</span></div>
+<div class="award"><div class="ihead" style="background:linear-gradient(135deg,#10333b,#1f6f7d)"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="9" width="34" height="24" rx="3"/><path d="M13 17h22M13 23h14"/><circle cx="32" cy="34" r="6"/><path d="M29 39l-2 6 5-2 5 2-2-6"/></svg></div><div class="y">2025</div><b>Certificate of Recognition</b><span>Academic Affairs Chair, Vanderbilt</span></div>
+          </div>
     <h2 style="margin-top:48px">Service &amp; leadership</h2>
     <div class="cur"><div><span class="tag">Current</span><b>Faculty Advisor, Bangladesh Student Association</b><div class="m">Indiana University Bloomington · advising the student organization and its executive board · <a href="https://bdsaiu.github.io/executive/">BDSA executive page</a></div></div></div>
     <div class="cols3" style="margin-top:28px">
