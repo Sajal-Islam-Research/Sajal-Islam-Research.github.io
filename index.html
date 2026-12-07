@@ -722,8 +722,8 @@ document.getElementById("stats").innerHTML = [
   [pubd.length, "peer-reviewed papers"],
   [invited.length + orals.length + posters.length, "talks and posters"],
   [47, "verified peer reviews for IEEE journals"],
-  ["2026", "IEEE NPSS Graduate Scholar"],
-  ["142", "hours of beam time at 4 accelerator facilities"]
+  ["142 h", "of heavy-ion beam time at 4 facilities"],
+  ["2026", "IEEE NPSS Graduate Scholar"]
 ].map(s => `<div><b>${s[0]}</b><span>${s[1]}</span></div>`).join("");
 document.getElementById("nTalks").textContent = invited.length + orals.length + posters.length;
 
